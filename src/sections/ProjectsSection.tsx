@@ -1,13 +1,14 @@
 'use client'
 import { motion, useScroll, useTransform, useInView, useSpring } from "framer-motion";
-import { useRef } from "react";
-import type { Project } from "@/types/project.types";
+import { useRef, useState } from "react";
+import type { Project, ProjectCategory } from "@/types/project.types";
 import Image from "next/image";
 import Link from "next/link";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 
 function ProjectItem({ project, index }: { project: Project; index: number }) {
   const t = useTranslations('projects.interface'); // Ambil namespace interface
+  const locale = useLocale();
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: false, margin: "-10%" });
 
@@ -74,6 +75,21 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
             <p className="text-xl md:text-2xl italic font-light text-foreground-secondary/90 leading-tight max-w-2xl">
               {project.subtitle}
             </p>
+            <div className="flex flex-wrap items-center gap-3">
+              {project.categories?.map((category) => (
+                <span
+                  key={category}
+                  className="border border-border px-3 py-1.5 text-[9px] uppercase tracking-[0.16em] text-foreground-secondary"
+                >
+                  {category}
+                </span>
+              ))}
+              {project.status && (
+                <span className="text-[9px] font-bold uppercase tracking-[0.16em] text-brand">
+                  {project.status}
+                </span>
+              )}
+            </div>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 pt-10 border-t border-border/10">
@@ -86,6 +102,14 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
             
             <div className="flex flex-col justify-between gap-8">
               <div className="flex flex-wrap gap-4">
+                <Link
+                  href={`/${locale}/projects/${project.id}`}
+                  className="group relative px-6 py-2.5 rounded-full border border-foreground/15 overflow-hidden flex items-center gap-3 transition-colors hover:border-brand"
+                >
+                  <span className="text-[10px] uppercase tracking-widest font-bold text-foreground-secondary group-hover:text-brand transition-colors">
+                    {locale === "id" ? "Lihat Detail" : "View Details"}
+                  </span>
+                </Link>
                 {project.githubUrl && (
                   <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="group relative px-6 py-2.5 rounded-full border border-brand/40 overflow-hidden flex items-center gap-3">
                     <div className="absolute inset-0 bg-brand translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
@@ -114,7 +138,24 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
 
 export function ProjectsSection() {
   const t = useTranslations('projects');
-  const projectsData = t.raw('projects');
+  const projectsData = t.raw('projects') as Project[];
+  const locale = useLocale();
+  const [activeCategory, setActiveCategory] = useState<string>("all");
+
+  const categories = [
+    { id: "all", label: locale === "id" ? "Semua" : "All" },
+    { id: "Game Development", label: locale === "id" ? "Pengembangan Game" : "Game Development" },
+    { id: "Mobile Development", label: locale === "id" ? "Pengembangan Mobile" : "Mobile Development" },
+    { id: "Software Development", label: locale === "id" ? "Pengembangan Perangkat Lunak" : "Software Development" },
+    { id: "Web Development", label: locale === "id" ? "Pengembangan Web" : "Web Development" },
+  ];
+
+  const filteredProjects = activeCategory === "all"
+    ? projectsData
+    : projectsData.filter((project) =>
+        project.categories?.includes(activeCategory as ProjectCategory),
+      );
+
   return (
     <section className="relative bg-background">
       {/* SECTION LABEL */}
@@ -127,11 +168,45 @@ export function ProjectsSection() {
         </div>
       </div>
 
+      <div className="relative z-40 mx-auto max-w-7xl px-6 pb-8 md:px-12 lg:px-24">
+        <div
+          className="flex flex-wrap gap-2"
+          role="group"
+          aria-label={locale === "id" ? "Filter kategori proyek" : "Filter project categories"}
+        >
+          {categories.map((category) => (
+            <button
+              key={category.id}
+              type="button"
+              aria-pressed={activeCategory === category.id}
+              onClick={() => setActiveCategory(category.id)}
+              className={`rounded-full border px-4 py-2 text-[9px] font-bold uppercase tracking-[0.14em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ${
+                activeCategory === category.id
+                  ? "border-brand bg-brand text-brand-foreground"
+                  : "border-border text-foreground-muted hover:border-border-hover hover:text-foreground"
+              }`}
+            >
+              {category.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
       {/* SECTION CONTENT */}
       <div className="relative">
-        {projectsData.map((project: Project, index: number) => (
-          <ProjectItem key={index} project={project} index={index} />
-        ))}
+        {filteredProjects.length > 0 ? (
+          filteredProjects.map((project: Project, index: number) => (
+            <ProjectItem key={project.id} project={project} index={index} />
+          ))
+        ) : (
+          <div className="flex min-h-[40vh] items-center justify-center px-6 text-center">
+            <p className="text-sm text-foreground-muted">
+              {locale === "id"
+                ? "Belum ada proyek dalam kategori ini."
+                : "No projects are available in this category."}
+            </p>
+          </div>
+        )}
       </div>
     </section>
   );

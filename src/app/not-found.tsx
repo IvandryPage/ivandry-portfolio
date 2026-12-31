@@ -78,7 +78,7 @@ export default function NotFound() {
             transition={{ delay: 1 }}
             className="absolute bottom-10 text-[9px] tracking-[0.3em] uppercase text-foreground-muted font-mono select-none"
           >
-            © 2026 / Path_Ref_Null
+            © 2027 / Path_Ref_Null
           </motion.div>
         </main>
       </body>

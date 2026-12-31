@@ -1,7 +1,7 @@
 {
   "header": {
     "title": "Arsip Karya",
-    "meta": "Dokumentasi — 2026"
+    "meta": "Dokumentasi — 2027"
   },
   "interface": {
     "projectIndexPrefix": "Proyek",
@@ -18,14 +18,31 @@
       "subtitle": "Ekstensi Visual Studio Code untuk lingkungan kerja Lab JIF",
       "concept": "Lab JIF adalah ekstensi profesional untuk Visual Studio Code yang dipublikasikan di VS Code Marketplace. Saya mengembangkan ekstensi ini untuk Lab JIF, tetapi source code tunduk pada NDA dan tidak tersedia untuk publik. Proyek ini dicantumkan untuk mendokumentasikan karya yang dapat ditampilkan secara publik tanpa mengungkap detail implementasi yang dibatasi.",
       "stack": ["Visual Studio Code", "Pengembangan Ekstensi"],
+      "categories": ["Software Development"],
+      "status": "Selesai",
+      "details": {
+        "context": "Lab JIF membutuhkan ekstensi yang terintegrasi dengan lingkungan kerja VS Code.",
+        "contribution": "Saya mengembangkan ekstensi untuk lingkungan Lab JIF. Source code dan detail implementasi tetap rahasia sesuai ketentuan NDA.",
+        "implementation": ["Pengembangan ekstensi VS Code", "Tooling yang berorientasi pada workspace"],
+        "challenges": ["Detail implementasi tidak dapat dijelaskan secara publik karena source code tunduk pada NDA."]
+      },
       "liveUrl": "https://marketplace.visualstudio.com/items?itemName=lab-jif.lab-jif"
     },
     {
       "id": "verdict",
       "title": "Verdict",
       "subtitle": "Game pengadilan kolaboratif berbasis bukti dan argumen",
-      "concept": "Verdict merupakan proyek kolaboratif Team Ø yang dikirimkan untuk GEMASTIK 2026. Dibangun dengan Unity 6, game ini menghadirkan proses penyelidikan saksi dan bukti, identifikasi kontradiksi, serta penyampaian argumen di pengadilan. Vertical slice yang terdokumentasi mencakup kesaksian, pemeriksaan silang, presentasi bukti, penalti, deteksi kontradiksi, dan progres pengadilan. Eksplorasi TKP serta penyusunan teori kasus masih dicatat sebagai fitur yang direncanakan. Kontribusi individual saya dalam tim masih perlu dikonfirmasi.",
+      "concept": "Verdict merupakan proyek kolaboratif Team Ø yang dikirimkan untuk GEMASTIK 2027. Dibangun dengan Unity 6, game ini menghadirkan proses penyelidikan saksi dan bukti, identifikasi kontradiksi, serta penyampaian argumen di pengadilan. Vertical slice yang terdokumentasi mencakup kesaksian, pemeriksaan silang, presentasi bukti, penalti, deteksi kontradiksi, dan progres pengadilan. Eksplorasi TKP serta penyusunan teori kasus masih dicatat sebagai fitur yang direncanakan. Kontribusi individual saya dalam tim masih perlu dikonfirmasi.",
       "stack": ["Unity 6", "C#", "URP", "ScriptableObjects", "Git", "Git LFS"],
+      "categories": ["Game Development"],
+      "status": "Pengumpulan Kompetisi",
+      "details": {
+        "context": "Verdict dikembangkan oleh Team Ø untuk kompetisi pengembangan game GEMASTIK 2027.",
+        "contribution": "Saya berkontribusi dalam tim beranggotakan tiga orang. Kepemilikan sistem dan tanggung jawab implementasi individual masih perlu dikonfirmasi.",
+        "features": ["Kesaksian saksi", "Pemeriksaan silang", "Presentasi bukti", "Deteksi kontradiksi", "Sistem penalti", "Progres pengadilan"],
+        "implementation": ["Sistem gameplay Unity 6", "Script C#", "Konten berbasis ScriptableObject", "Logika pengadilan berbasis data"],
+        "challenges": ["Eksplorasi TKP dan penyusunan teori kasus masih merupakan fitur yang direncanakan, bukan implementasi yang telah selesai."]
+      },
       "imageUrl": "/assets/verdict.png",
       "githubUrl": "https://github.com/IvandryPage/verdict"
     },
@@ -35,6 +52,14 @@
       "subtitle": "Catatan pengetahuan pribadi dengan penyimpanan lokal",
       "concept": "Chronicle Log adalah aplikasi untuk menyimpan dan mengambil catatan pengetahuan secara privat pada perangkat. Aplikasi dibangun dengan .NET MAUI dan C#, menggunakan SQLite untuk penyimpanan lokal serta enkripsi pada lapisan aplikasi untuk catatan yang dilindungi. Repositori menekankan konsep akses berbasis memori; status implementasi detailnya perlu diperiksa pada dokumentasi yang tersedia.",
       "stack": [".NET MAUI", "C#", "SQLite", "Memory-Keyed Encryption"],
+      "categories": ["Mobile Development", "Software Development"],
+      "status": "Selesai",
+      "details": {
+        "context": "Chronicle Log adalah aplikasi pribadi untuk menyimpan dan mengambil pengetahuan secara privat pada perangkat lokal.",
+        "contribution": "Saya mengembangkan aplikasi beserta penyimpanan data lokal dan mekanisme aksesnya.",
+        "features": ["Penyimpanan pengetahuan lokal", "Persistensi SQLite", "Akses catatan yang dilindungi"],
+        "implementation": ["Struktur aplikasi .NET MAUI", "Logika C#", "Penyimpanan berbasis SQLite", "Enkripsi pada lapisan aplikasi"]
+      },
       "imageUrl": "/assets/chronicle-log.webp",
       "liveUrl": "https://github.com/IvandryPage/chronicle-log/releases/tag/v1.2.0",
       "githubUrl": "https://github.com/IvandryPage/chronicle-log"
@@ -45,6 +70,8 @@
       "subtitle": "Arsip pembelajaran C++, SFML, dan sistem game",
       "concept": "Pixelated adalah arsip pengembangan C++ yang mendokumentasikan eksperimen pemrograman game dan fundamental engine. Proyek mencakup penggunaan SFML, percobaan render loop dan sistem, catatan teknis, serta roadmap pembelajaran Unreal Engine. Ini merupakan dokumentasi perkembangan belajar, bukan satu game dengan cakupan fitur tunggal.",
       "stack": ["C++", "SFML", "Arsitektur ECS"],
+      "categories": ["Game Development", "Software Development"],
+      "status": "Eksperimental",
       "imageUrl": "/assets/pixelated.webp",
       "githubUrl": "https://github.com/IvandryPage/pixelated"
     },
@@ -54,8 +81,10 @@
       "subtitle": "Narasi terminal tentang tekanan akademik dan keraguan diri",
       "concept": "Recrafted adalah proyek narasi terminal berbasis C++ yang mengeksplorasi tekanan akademik melalui pilihan pemain. Dialog percabangan menampilkan dilema dan konsekuensinya tanpa antarmuka grafis. Proyek ini menunjukkan pemanfaatan desain naratif dan logika keputusan dalam format command-line yang terarah.",
       "stack": ["C++", "Terminal-UI", "Logika Percabangan", "Desain Naratif"],
+      "categories": ["Game Development", "Software Development"],
+      "status": "Selesai",
       "imageUrl": "/assets/recrafted.webp",
-      "liveUrl": "#",
+      "liveUrl": "https://github.com/IvandryPage/recrafted/releases/tag/v1.0.0",
       "githubUrl": "https://github.com/IvandryPage/recrafted"
     },
     {
@@ -64,6 +93,14 @@
       "subtitle": "Pengelola playlist terminal dengan struktur data dasar",
       "concept": "RAiVFY adalah proyek akhir mata kuliah Algoritma dan Struktur Data yang dikembangkan menggunakan C++ bersama Muhammad Rafid Habibi. Aplikasi terminal mengelola playlist dan menerapkan algoritma serta pengorganisasian data untuk menambah, menghapus, mencari, mengurutkan, dan menelusuri entri. Proyek berfokus pada penerapan konsep praktikum secara langsung.",
       "stack": ["C++", "Linked List", "Stack & Queue", "Sorting/Searching"],
+      "categories": ["Software Development"],
+      "status": "Proyek Akademik",
+      "details": {
+        "context": "RAiVFY merupakan proyek akhir mata kuliah praktikum Algoritma dan Struktur Data.",
+        "contribution": "Saya mengerjakan implementasi C++ secara kolaboratif dengan Muhammad Rafid Habibi.",
+        "features": ["Pengelolaan entri playlist", "Operasi pencarian dan pengurutan", "Interaksi terminal"],
+        "implementation": ["Implementasi C++ prosedural", "Struktur data untuk pengorganisasian playlist", "Input dan output terminal"]
+      },
       "imageUrl": "/assets/raivfy.webp",
       "githubUrl": "https://github.com/IvandryPage/praktikum-algo-project"
     },
@@ -73,6 +110,14 @@
       "subtitle": "Project akhir Pemrograman Web untuk pengelolaan sumber daya",
       "concept": "TeraHub adalah aplikasi web PHP dan MySQL yang dikembangkan untuk tugas akhir mata kuliah Pemrograman Web bersama Muhammad Rafid Habibi. Aplikasi menerapkan operasi create, read, update, dan delete pada sumber daya digital, dengan session handling, validasi sisi server, dan antarmuka yang dirender oleh server.",
       "stack": ["PHP", "MySQL", "Web Architecture"],
+      "categories": ["Web Development", "Software Development"],
+      "status": "Proyek Akademik",
+      "details": {
+        "context": "TeraHub dikembangkan sebagai tugas akhir mata kuliah Pemrograman Web.",
+        "contribution": "Saya berkolaborasi dengan Muhammad Rafid Habibi pada implementasi PHP dan MySQL.",
+        "features": ["Membuat dan mengelola record", "Membaca dan memperbarui data", "Operasi penghapusan", "Session handling"],
+        "implementation": ["Logika server PHP", "Penyimpanan relasional MySQL", "Operasi CRUD", "Antarmuka yang dirender oleh server"]
+      },
       "imageUrl": "/assets/terahub.webp",
       "githubUrl": "https://github.com/IvandryPage/praktikum-web-project"
     },
@@ -82,6 +127,8 @@
       "subtitle": "Pengelolaan data lingkungan dan sumber daya berbasis PHP",
       "concept": "Nadi Bumi adalah proyek web PHP untuk mengelola catatan data lingkungan atau sumber daya. Proyek menggunakan database MySQL atau MariaDB serta HTML yang dirender server, dengan operasi CRUD, session handling, validasi input, dan konten dinamis. Repositori mendokumentasikan setup lokal XAMPP; klaim integrasi API BMKG pada deskripsi sebelumnya tidak didukung oleh dokumentasi repositori.",
       "stack": ["PHP", "API BMKG", "JSON Parsing", "Web Integration"],
+      "categories": ["Web Development", "Software Development"],
+      "status": "Selesai",
       "imageUrl": "/assets/nadi-bumi.webp",
       "githubUrl": "https://github.com/IvandryPage/nadi-bumi"
     },
@@ -91,6 +138,14 @@
       "subtitle": "Aplikasi bersepeda Flutter untuk panduan rute dan riwayat gowes",
       "concept": "Senapath adalah proyek mobile Flutter untuk aktivitas bersepeda. Aplikasi menggunakan GPS dan data rute GPX lokal, Drift untuk riwayat perjalanan, serta Supabase untuk akun dan fitur cloud. Dokumentasi repositori mencatat impor dan navigasi rute, perekaman gowes, keanggotaan tim, berbagi aktivitas, estimasi durasi rute dengan KNN lokal, dan sinkronisasi profil.",
       "stack": ["Flutter", "Dart", "Supabase", "Drift", "GPS", "KNN"],
+      "categories": ["Mobile Development", "Software Development"],
+      "status": "Selesai",
+      "details": {
+        "context": "Senapath dikembangkan sebagai proyek Pemrograman Aplikasi Mobile untuk aktivitas bersepeda.",
+        "contribution": "Saya mengembangkan aplikasi Flutter dan fitur yang terdokumentasi pada repositori.",
+        "features": ["Impor dan navigasi rute GPX", "Perekaman gowes berbasis GPS", "Riwayat gowes lokal", "Keanggotaan tim", "Berbagi aktivitas", "Estimasi durasi rute lokal"],
+        "implementation": ["Flutter dan Dart", "Drift untuk data gowes lokal", "Supabase untuk akun dan cloud", "Estimasi durasi rute berbasis KNN lokal"]
+      },
       "imageUrl": "/assets/senapath.jpg",
       "githubUrl": "https://github.com/IvandryPage/senapath-app"
     },
@@ -100,6 +155,14 @@
       "subtitle": "Pencatat pengeluaran Flutter dengan fitur lokal dan cloud",
       "concept": "Mizanaa adalah proyek akademik Flutter untuk pengelolaan pengeluaran pribadi. Repositorinya berisi layar transaksi dan analisis, kalender, penyimpanan lokal SQLite dan shared preferences, state management Provider, layanan transaksi berulang, notifikasi, serta konfigurasi Firebase atau Firestore. README tidak menyajikan ringkasan status fitur secara lengkap, sehingga deskripsinya dibatasi pada area yang memang tampak dalam struktur repositori.",
       "stack": ["Flutter", "Dart", "SQLite", "Firebase", "Provider", "Notifikasi"],
+      "categories": ["Mobile Development", "Software Development"],
+      "status": "Proyek Akademik",
+      "details": {
+        "context": "Mizanaa dikembangkan sebagai proyek akademik Flutter untuk pencatatan pengeluaran pribadi.",
+        "contribution": "Saya mengembangkan area aplikasi yang tersedia pada repositori.",
+        "features": ["Pengelolaan transaksi", "Layar analisis keuangan", "Kalender", "Layanan transaksi berulang", "Notifikasi"],
+        "implementation": ["Flutter dan Dart", "SQLite dan shared preferences", "State management Provider", "Konfigurasi Firebase dan Firestore"]
+      },
       "imageUrl": "/assets/mizanaa.png",
       "githubUrl": "https://github.com/IvandryPage/mizanaa"
     }

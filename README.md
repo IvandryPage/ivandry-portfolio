@@ -1,4 +1,4 @@
-# IVANDRY // ARCHIVE 2026
+# IVANDRY // ARCHIVE 2027
 
 <div align="center">
   <p>✦ <i>A data-driven portfolio capturing the intersection of logic and interface.</i> ✦</p>
