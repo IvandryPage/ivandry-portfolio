@@ -76,7 +76,7 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12 pt-10 border-t border-white/10">
+          <div className="grid md:grid-cols-2 gap-12 pt-10 border-t border-border/10">
             <div className="space-y-4">
                <h4 className="text-[9px] tracking-[0.2em] uppercase text-foreground-muted font-bold">{t('conceptLabel')}</h4>
                <p className="text-sm leading-relaxed text-foreground-secondary">
@@ -95,7 +95,7 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
                   </Link>
                 )}
                 {project.liveUrl && (
-                  <Link href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="px-4 py-2.5 text-[10px] uppercase tracking-widest text-foreground-muted hover:text-white transition-colors">
+                  <Link href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="px-4 py-2.5 text-[10px] uppercase tracking-widest text-foreground-muted hover:text-foreground transition-colors">
                     {t('actions.releases')}
                   </Link>
                 )}

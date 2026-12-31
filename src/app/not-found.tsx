@@ -15,7 +15,7 @@ export default function NotFound() {
             <div className="absolute inset-0 opacity-[0.02]" 
                  style={{ backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3C/svg%3E")` }} 
             />
-            <div className="absolute inset-0 opacity-[0.03] bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-size-[100px_100px]" />
+            <div className="absolute inset-0 opacity-[0.03] bg-[linear-gradient(to_right,var(--foreground)_1px,transparent_1px),linear-gradient(to_bottom,var(--foreground)_1px,transparent_1px)] bg-size-[100px_100px]" />
           </div>
 
           {/* Main Content */}
@@ -49,7 +49,7 @@ export default function NotFound() {
               <h2 className="text-lg md:text-xl font-medium tracking-tight">
                 You&apos;ve reached an empty space.
               </h2>
-              <p className="text-[10px] md:text-xs tracking-[0.2em] uppercase text-muted-foreground opacity-70">
+              <p className="text-[10px] md:text-xs tracking-[0.2em] uppercase text-foreground-muted opacity-70">
                 The page you are looking for does not exist
               </p>
             </motion.div>
@@ -76,7 +76,7 @@ export default function NotFound() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 0.4 }}
             transition={{ delay: 1 }}
-            className="absolute bottom-10 text-[9px] tracking-[0.3em] uppercase text-muted-foreground font-mono select-none"
+            className="absolute bottom-10 text-[9px] tracking-[0.3em] uppercase text-foreground-muted font-mono select-none"
           >
             © 2026 / Path_Ref_Null
           </motion.div>

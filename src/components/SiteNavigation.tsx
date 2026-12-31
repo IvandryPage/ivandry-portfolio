@@ -36,7 +36,7 @@ export function SiteNavigation() {
             px-6 py-3 rounded-full border border-border/50
             transition-all duration-500 ease-[0.22, 1, 0.36, 1]
             ${isScrolled 
-              ? 'bg-background-surface/80 shadow-[0_8px_32px_rgba(0,0,0,0.4)] w-full max-w-md' 
+              ? 'bg-background-surface/80 shadow-lg w-full max-w-md'
               : 'bg-transparent border-transparent w-full max-w-7xl'}
           `}
         >

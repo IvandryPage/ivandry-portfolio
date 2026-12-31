@@ -33,7 +33,10 @@ export function HeroSection() {
     <section className="relative min-h-screen w-full flex flex-col justify-center md:justify-end overflow-hidden bg-background px-6 md:px-12 lg:px-24 md:pb-32">
       {/* Background Glow */}
       <div className="absolute top-0 left-0 w-full h-full -z-10 pointer-events-none">
-        <div className="absolute top-[-10%] left-[-5%] w-[60%] md:w-[35%] h-[35%] rounded-full bg-brand/5 blur-[120px]" />
+        <div
+          className="absolute inset-0"
+          style={{ background: "var(--gradient-hero)" }}
+        />
       </div>
 
       <div className="max-w-7xl w-full mx-auto pt-32 md:pt-20">
