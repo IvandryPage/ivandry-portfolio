@@ -23,7 +23,7 @@ export function SiteFooter() {
   }
 
   return (
-    <footer className="relative bg-background pt-32 pb-12 px-6 md:px-12 lg:px-24 border-t border-border/40 overflow-x-clip">
+    <footer className="relative bg-background pt-24 pb-12 px-6 md:pt-32 md:px-12 lg:px-24 border-t border-border/40 overflow-x-clip">
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid lg:grid-cols-12 gap-16 lg:gap-24 items-end">
           
@@ -43,15 +43,15 @@ export function SiteFooter() {
             </motion.div>
 
             {/* Email Link */}
-            <motion.a href={FOOTER_DATA.email.href} target='_blank' initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp} className="group flex flex-col w-fit max-w-full">
+            <motion.a href={FOOTER_DATA.email.href} target='_blank' initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp} className="group flex min-h-11 flex-col w-fit max-w-full">
               <span className="text-[9px] uppercase tracking-widest text-foreground-muted mb-3 italic font-serif">
                 {t('cta.inquiry')}
               </span>
-              <div className="flex items-center gap-5 overflow-hidden"> {/* Safety overflow */}
-                <span className="text-xl md:text-4xl tracking-tighter font-medium text-foreground-secondary group-hover:text-brand transition-colors duration-500 truncate">
+              <div className="flex items-center gap-4 md:gap-5 overflow-hidden">
+                <span className="break-all text-lg sm:text-xl md:text-4xl tracking-tighter font-medium text-foreground-secondary group-hover:text-brand transition-colors duration-300">
                   {FOOTER_DATA.email.address}
                 </span>
-                <div className="shrink-0 w-10 h-10 rounded-full border border-border flex items-center justify-center group-hover:border-brand group-hover:bg-brand/5 transition-all">
+                <div className="shrink-0 w-11 h-11 rounded-full border border-border flex items-center justify-center group-hover:border-brand group-hover:bg-brand/5 transition-colors duration-300">
                   <MailIcon size={18} className="group-hover:scale-110 transition-transform" />
                 </div>
               </div>
@@ -61,9 +61,9 @@ export function SiteFooter() {
 
           {/* RIGHT SIDE */}
           <div className="lg:col-span-5 space-y-12 lg:text-right">
-            <motion.button onClick={scrollToTop} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp} className="group inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.3em] text-foreground-muted hover:text-brand transition-colors">
+            <motion.button onClick={scrollToTop} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeInUp} className="group inline-flex min-h-11 items-center gap-3 text-[10px] uppercase tracking-[0.25em] text-foreground-muted hover:text-brand transition-colors duration-200">
               {t('backToTop')}
-              <div className="w-8 h-8 rounded-full border border-border flex items-center justify-center group-hover:-translate-y-1 group-hover:border-brand transition-all">
+              <div className="w-11 h-11 rounded-full border border-border flex items-center justify-center group-hover:-translate-y-1 group-hover:border-brand transition-[transform,border-color] duration-300">
                 <ArrowUpIcon size={14} />
               </div>
             </motion.button>
@@ -82,7 +82,7 @@ export function SiteFooter() {
                     initial={{ opacity: 0, x: 20 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     transition={{ delay: index * 0.1 }}
-                    className="group flex items-center gap-4 text-lg md:text-xl font-medium text-foreground-secondary hover:text-brand transition-all"
+                    className="group flex min-h-11 items-center gap-4 text-lg md:text-xl font-medium text-foreground-secondary hover:text-brand transition-colors duration-200"
                   >
                     <span className="text-[10px] font-serif italic opacity-0 group-hover:opacity-40 transition-opacity">0{index + 1}</span>
                     <span className="border-b border-transparent group-hover:border-brand tracking-tight capitalize">

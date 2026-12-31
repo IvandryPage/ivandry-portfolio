@@ -23,7 +23,7 @@ export function AboutSection() {
   return (
     <section 
       ref={containerRef} 
-      className="relative bg-background border-t border-border/40 py-24 md:py-40 overflow-x-clip"
+      className="relative bg-background border-t border-border/40 py-20 md:py-32 lg:py-40 overflow-x-clip"
     >
       {/* SECTION HEADER (Sticky) */}
       <div className="absolute inset-0 pointer-events-none">
@@ -156,7 +156,7 @@ function TimelineItem({ exp }: { exp: Experience }) {
       {/* THE DOT */}
       <div className={`
         absolute -left-[44.5px] md:-left-[52.5px] top-1.5 w-2.5 h-2.5 rounded-full 
-        bg-background border transition-all duration-700 z-20 flex items-center justify-center
+        bg-background border transition-[border-color,transform] duration-500 z-20 flex items-center justify-center
         ${isInView ? 'border-brand' : 'border-border'}
       `}>
         {/* Inner Dot: Otomatis muncul kalau garis sudah sampai (isInView) atau di-hover */}

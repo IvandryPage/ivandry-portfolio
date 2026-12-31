@@ -34,7 +34,7 @@ export function SiteNavigation() {
           className={`
             pointer-events-auto relative flex items-center justify-between
             px-6 py-3 rounded-full border border-border/50
-            transition-all duration-500 ease-[0.22, 1, 0.36, 1]
+            transition-[width,background-color,border-color,box-shadow] duration-300 ease-[0.22, 1, 0.36, 1]
             ${isScrolled 
               ? 'bg-background-surface/80 shadow-lg w-full max-w-md'
               : 'bg-transparent border-transparent w-full max-w-7xl'}
@@ -45,7 +45,7 @@ export function SiteNavigation() {
             <div className="absolute inset-0 rounded-full opacity-[0.03] pointer-events-none" />
           )}
 
-          <motion.a href="#" className="text-[10px] tracking-[0.4em] font-bold text-foreground uppercase">
+          <motion.a href="#" className="flex min-h-11 items-center text-[10px] tracking-[0.4em] font-bold text-foreground uppercase">
             {author('name')}<span className="text-brand">.</span>
           </motion.a>
 
@@ -55,7 +55,7 @@ export function SiteNavigation() {
               <motion.a
                 key={link.id}
                 href={link.href}
-                className="px-4 py-1.5 text-[10px] tracking-widest uppercase text-foreground-secondary hover:text-brand transition-colors rounded-full relative group"
+                className="flex min-h-11 items-center px-4 py-1.5 text-[10px] tracking-widest uppercase text-foreground-secondary hover:text-brand transition-colors duration-200 rounded-full relative group"
               >
                 <span className="relative z-10">{t(link.id)}</span>
                 <motion.div className="absolute inset-0 bg-brand/10 rounded-full opacity-0 group-hover:opacity-100 transition-opacity" />
@@ -63,7 +63,7 @@ export function SiteNavigation() {
             ))}
           </div>
 
-          <button onClick={() => setIsOpen(true)} className="md:hidden flex flex-col gap-1 px-2">
+          <button onClick={() => setIsOpen(true)} aria-label={t('works')} className="md:hidden flex h-11 w-11 items-center justify-center flex-col gap-1 px-2">
             <div className="w-4 h-px bg-brand" />
             <div className="w-4 h-px bg-foreground-muted" />
           </button>
@@ -81,7 +81,7 @@ export function SiteNavigation() {
           >
             <button
               onClick={() => setIsOpen(false)}
-              className="absolute top-10 right-10 text-[10px] tracking-[0.5em] text-foreground-muted hover:text-brand uppercase"
+              className="absolute top-6 right-6 flex h-11 items-center px-3 text-[10px] tracking-[0.25em] text-foreground-muted hover:text-brand uppercase transition-colors duration-200 md:right-10"
             >
               {t('close')} [×]
             </button>

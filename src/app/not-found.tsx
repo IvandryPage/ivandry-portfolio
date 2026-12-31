@@ -62,7 +62,7 @@ export default function NotFound() {
             >
               <Link 
                 href="/"
-                className="group relative flex items-center gap-8 px-12 py-4 border border-foreground/10 rounded-full hover:border-brand/40 transition-all duration-500"
+                className="group relative flex min-h-11 items-center gap-5 px-8 py-4 border border-foreground/10 rounded-full hover:border-brand/40 transition-colors duration-300 sm:gap-8 sm:px-12"
               >
                 <ArrowLeftIcon />
                 <span className="text-[10px] tracking-[0.4em] uppercase font-bold group-hover:text-brand transition-colors">

@@ -85,11 +85,11 @@ export default async function ProjectDetailPage({ params }: PageProps) {
   ];
 
   return (
-    <main className="min-h-screen bg-background px-6 pb-24 pt-32 md:px-12 lg:px-24">
+    <main className="min-h-screen overflow-x-hidden bg-background px-5 pb-20 pt-28 sm:px-6 md:px-12 md:pb-24 md:pt-32 lg:px-24">
       <article className="mx-auto max-w-5xl">
         <Link
           href={`/${locale}/#works`}
-          className="mb-12 inline-flex text-[10px] font-bold uppercase tracking-[0.24em] text-foreground-muted transition-colors hover:text-brand focus-visible:text-brand"
+          className="mb-10 inline-flex min-h-11 items-center text-[10px] font-bold uppercase tracking-[0.18em] text-foreground-muted transition-colors duration-200 hover:text-brand sm:mb-12"
         >
           ← {labels.back}
         </Link>
@@ -99,7 +99,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
             {project.categories?.map((category) => (
               <span
                 key={category}
-                className="border border-border px-3 py-1.5 text-[9px] uppercase tracking-[0.16em] text-foreground-secondary"
+                className="rounded-full border border-border bg-background-surface px-3 py-1.5 text-[9px] uppercase tracking-[0.14em] text-foreground-secondary"
               >
                 {category}
               </span>
@@ -110,14 +110,14 @@ export default async function ProjectDetailPage({ params }: PageProps) {
               </span>
             )}
           </div>
-          <h1 className="text-5xl leading-none tracking-[-0.05em] md:text-7xl">{project.title}</h1>
-          <p className="mt-5 max-w-3xl text-xl leading-relaxed text-foreground-secondary">
+          <h1 className="break-words text-[clamp(2.75rem,12vw,4.5rem)] leading-[0.92] tracking-[-0.05em] md:text-7xl">{project.title}</h1>
+          <p className="mt-5 max-w-3xl text-lg leading-8 text-foreground-secondary md:text-xl">
             {project.subtitle}
           </p>
         </header>
 
-        <div className="grid gap-14 pt-12 md:grid-cols-[180px_1fr]">
-          <aside className="text-[10px] uppercase tracking-[0.18em] text-foreground-muted">
+        <div className="grid gap-10 pt-10 md:grid-cols-[180px_1fr] md:gap-14 md:pt-12">
+          <aside className="border-b border-border pb-8 text-[10px] uppercase tracking-[0.18em] text-foreground-muted md:border-b-0 md:border-r md:pb-0 md:pr-8">
             <p>{labels.status}</p>
             <p className="mt-2 text-brand">{project.status || "—"}</p>
             <p className="mt-8">{isId ? "Teknologi" : "Technology"}</p>
@@ -183,7 +183,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
                     href={project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="rounded-full border border-brand/40 px-5 py-2.5 text-[10px] font-bold uppercase tracking-[0.16em] text-foreground transition-colors hover:border-brand hover:text-brand"
+                    className="flex min-h-11 items-center rounded-full border border-brand/40 px-5 py-2.5 text-[10px] font-bold uppercase tracking-[0.14em] text-foreground transition-colors duration-200 hover:border-brand hover:text-brand"
                   >
                     {labels.repository}
                   </a>
@@ -193,7 +193,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
                     href={project.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="rounded-full border border-border px-5 py-2.5 text-[10px] font-bold uppercase tracking-[0.16em] text-foreground-secondary transition-colors hover:border-border-hover hover:text-brand"
+                    className="flex min-h-11 items-center rounded-full border border-border px-5 py-2.5 text-[10px] font-bold uppercase tracking-[0.14em] text-foreground-secondary transition-colors duration-200 hover:border-border-hover hover:text-brand"
                   >
                     {labels.visit}
                   </a>

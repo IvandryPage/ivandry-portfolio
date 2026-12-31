@@ -29,7 +29,7 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
   const imageFilter = useTransform(saturation, (s) => `grayscale(${1 - s}) saturate(${s}) brightness(0.55)`);
 
   return (
-    <section ref={ref} className="relative h-[120vh] flex items-center overflow-hidden">
+    <section ref={ref} className="relative min-h-[85svh] md:h-[120vh] flex items-center py-24 md:py-0 overflow-hidden">
       {project.imageUrl && (
         <div className="absolute inset-0 w-full h-full z-0">
           <motion.div
@@ -56,7 +56,7 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
         style={{ opacity: contentOpacity, y: contentY }}
         className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 lg:px-24"
       >
-        <div className="max-w-4xl space-y-8">
+        <div className="max-w-4xl space-y-6 md:space-y-8">
           <div className="flex items-center gap-4">
             <span className="text-[10px] tracking-[0.5em] font-bold text-brand uppercase">
               {t('projectIndexPrefix')} {String(index + 1).padStart(2, "0")}
@@ -69,17 +69,17 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
           </div>
 
           <div className="space-y-4">
-            <h2 className="text-[clamp(2.5rem,8vw,6.5rem)] leading-[0.9] tracking-[-0.05em] font-medium text-foreground">
+            <h2 className="text-[clamp(2.25rem,8vw,6.5rem)] leading-[0.92] tracking-[-0.05em] font-medium text-foreground">
               {project.title}
             </h2>
-            <p className="text-xl md:text-2xl italic font-light text-foreground-secondary/90 leading-tight max-w-2xl">
+            <p className="text-lg md:text-2xl italic font-light text-foreground-secondary/90 leading-tight max-w-2xl">
               {project.subtitle}
             </p>
             <div className="flex flex-wrap items-center gap-3">
               {project.categories?.map((category) => (
                 <span
                   key={category}
-                  className="border border-border px-3 py-1.5 text-[9px] uppercase tracking-[0.16em] text-foreground-secondary"
+                  className="rounded-full border border-border bg-background/20 px-3 py-1.5 text-[9px] uppercase tracking-[0.14em] text-foreground-secondary"
                 >
                   {category}
                 </span>
@@ -92,10 +92,10 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
             </div>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12 pt-10 border-t border-border/10">
+          <div className="grid md:grid-cols-2 gap-8 md:gap-12 pt-6 md:pt-10 border-t border-border/10">
             <div className="space-y-4">
                <h4 className="text-[9px] tracking-[0.2em] uppercase text-foreground-muted font-bold">{t('conceptLabel')}</h4>
-               <p className="text-sm leading-relaxed text-foreground-secondary">
+               <p className="max-w-xl text-sm leading-7 md:leading-relaxed text-foreground-secondary">
                  {project.concept}
                </p>
             </div>
@@ -104,14 +104,14 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
               <div className="flex flex-wrap gap-4">
                 <Link
                   href={`/${locale}/projects/${project.id}`}
-                  className="group relative px-6 py-2.5 rounded-full border border-foreground/15 overflow-hidden flex items-center gap-3 transition-colors hover:border-brand"
+                  className="group relative min-h-11 px-5 md:px-6 py-3 rounded-full border border-foreground/15 overflow-hidden flex items-center justify-center gap-3 transition-colors duration-200 hover:border-brand"
                 >
                   <span className="text-[10px] uppercase tracking-widest font-bold text-foreground-secondary group-hover:text-brand transition-colors">
                     {locale === "id" ? "Lihat Detail" : "View Details"}
                   </span>
                 </Link>
                 {project.githubUrl && (
-                  <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="group relative px-6 py-2.5 rounded-full border border-brand/40 overflow-hidden flex items-center gap-3">
+                  <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer" className="group relative min-h-11 px-5 md:px-6 py-3 rounded-full border border-brand/40 overflow-hidden flex items-center justify-center gap-3 transition-colors duration-200">
                     <div className="absolute inset-0 bg-brand translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
                     <span className="relative z-10 text-[10px] uppercase tracking-widest font-bold group-hover:text-background transition-colors">
                       {t('actions.source')}
@@ -119,7 +119,7 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
                   </Link>
                 )}
                 {project.liveUrl && (
-                  <Link href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="px-4 py-2.5 text-[10px] uppercase tracking-widest text-foreground-muted hover:text-foreground transition-colors">
+                  <Link href={project.liveUrl} target="_blank" rel="noopener noreferrer" className="min-h-11 px-4 py-3 text-[10px] uppercase tracking-widest text-foreground-muted hover:text-foreground transition-colors duration-200">
                     {t('actions.releases')}
                   </Link>
                 )}
@@ -180,7 +180,7 @@ export function ProjectsSection() {
               type="button"
               aria-pressed={activeCategory === category.id}
               onClick={() => setActiveCategory(category.id)}
-              className={`rounded-full border px-4 py-2 text-[9px] font-bold uppercase tracking-[0.14em] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring ${
+              className={`min-h-11 rounded-full border px-4 py-2.5 text-[9px] font-bold uppercase tracking-[0.12em] transition-colors duration-200 ${
                 activeCategory === category.id
                   ? "border-brand bg-brand text-brand-foreground"
                   : "border-border text-foreground-muted hover:border-border-hover hover:text-foreground"
