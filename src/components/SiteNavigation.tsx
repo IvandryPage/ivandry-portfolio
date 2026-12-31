@@ -1,12 +1,50 @@
 'use client'
 import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion'
 import { useState, useEffect } from 'react'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
+import { usePathname } from '@/i18n/routing'
 import { NAV_LINKS } from '@/contents/navigation'
+
+function LocaleSwitch({
+  locale,
+  pathname,
+  className = '',
+}: {
+  locale: string
+  pathname: string
+  className?: string
+}) {
+  const localeHref = (targetLocale: 'en' | 'id') =>
+    `/${targetLocale}${pathname === '/' ? '' : pathname}`
+
+  return (
+    <div
+      className={`flex shrink-0 items-center rounded-full border border-border/60 bg-background-surface/40 p-0.5 ${className}`}
+      aria-label={locale === 'id' ? 'Pilih bahasa' : 'Choose language'}
+    >
+      {(['en', 'id'] as const).map((item) => (
+        <a
+          key={item}
+          href={localeHref(item)}
+          aria-current={locale === item ? 'page' : undefined}
+          className={`flex h-8 min-w-9 items-center justify-center rounded-full px-2 text-[9px] font-bold uppercase tracking-[0.1em] transition-colors duration-200 ${
+            locale === item
+              ? 'bg-brand text-brand-foreground'
+              : 'text-foreground-muted hover:text-foreground'
+          }`}
+        >
+          {item}
+        </a>
+      ))}
+    </div>
+  )
+}
 
 export function SiteNavigation() {
   const t = useTranslations('common.nav')
   const author = useTranslations('common.author')
+  const locale = useLocale()
+  const pathname = usePathname()
   const { scrollY } = useScroll()
   const [isScrolled, setIsScrolled] = useState(false)
   const [isOpen, setIsOpen] = useState(false)
@@ -33,11 +71,11 @@ export function SiteNavigation() {
           style={{ scale: navScale, y: navY }}
           className={`
             pointer-events-auto relative flex items-center justify-between
-            px-6 py-3 rounded-full border border-border/50
+            rounded-full border border-border/50
             transition-[width,background-color,border-color,box-shadow] duration-300 ease-[0.22, 1, 0.36, 1]
             ${isScrolled 
-              ? 'bg-background-surface/80 shadow-lg w-full max-w-md'
-              : 'bg-transparent border-transparent w-full max-w-7xl'}
+              ? 'bg-background-surface/80 shadow-lg w-full max-w-md px-4 py-2 md:w-fit md:max-w-[calc(100vw-3rem)]'
+              : 'bg-transparent border-transparent w-full max-w-7xl px-6 py-3'}
           `}
         >
           {/* Noise Overlay */}
@@ -45,28 +83,32 @@ export function SiteNavigation() {
             <div className="absolute inset-0 rounded-full opacity-[0.03] pointer-events-none" />
           )}
 
-          <motion.a href="#" className="flex min-h-11 items-center text-[10px] tracking-[0.4em] font-bold text-foreground uppercase">
+          <motion.a href="#" className={`flex min-h-11 shrink-0 items-center text-[10px] font-bold text-foreground uppercase transition-[letter-spacing] duration-300 ${isScrolled ? 'tracking-[0.2em]' : 'tracking-[0.4em]'}`}>
             {author('name')}<span className="text-brand">.</span>
           </motion.a>
 
           {/* Desktop Links - i18n Applied */}
-          <div className="hidden md:flex items-center gap-1">
+          <div className={`hidden md:flex shrink-0 items-center ${isScrolled ? 'gap-0' : 'gap-2'}`}>
             {NAV_LINKS.map(link => (
               <motion.a
                 key={link.id}
                 href={link.href}
-                className="flex min-h-11 items-center px-4 py-1.5 text-[10px] tracking-widest uppercase text-foreground-secondary hover:text-brand transition-colors duration-200 rounded-full relative group"
+                className={`flex min-h-11 shrink-0 items-center py-1.5 text-[10px] tracking-widest uppercase text-foreground-secondary hover:text-brand transition-colors duration-200 rounded-full relative group ${isScrolled ? 'px-2' : 'px-4'}`}
               >
                 <span className="relative z-10">{t(link.id)}</span>
                 <motion.div className="absolute inset-0 bg-brand/10 rounded-full opacity-0 group-hover:opacity-100 transition-opacity" />
               </motion.a>
             ))}
+            <LocaleSwitch locale={locale} pathname={pathname} />
           </div>
 
-          <button onClick={() => setIsOpen(true)} aria-label={t('works')} className="md:hidden flex h-11 w-11 items-center justify-center flex-col gap-1 px-2">
-            <div className="w-4 h-px bg-brand" />
-            <div className="w-4 h-px bg-foreground-muted" />
-          </button>
+          <div className="flex items-center gap-2 md:hidden">
+            <LocaleSwitch locale={locale} pathname={pathname} />
+            <button onClick={() => setIsOpen(true)} aria-label={t('works')} className="md:hidden flex h-11 w-11 items-center justify-center flex-col gap-1 px-2">
+              <div className="w-4 h-px bg-brand" />
+              <div className="w-4 h-px bg-foreground-muted" />
+            </button>
+          </div>
         </motion.nav>
       </div>
 
