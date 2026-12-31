@@ -1,12 +1,15 @@
 'use client'
 import { motion } from 'framer-motion'
 import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 import "@/app/globals.css"
 import { ArrowLeftIcon } from '@phosphor-icons/react'
 
 export default function NotFound() {
+  const locale = usePathname().startsWith('/id') ? 'id' : 'en'
+
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang={locale} suppressHydrationWarning>
       <body className="bg-background m-0 overflow-hidden selection:bg-brand/30 text-foreground">
         <main className="relative min-h-screen flex flex-col items-center justify-center px-6">
           
@@ -47,10 +50,10 @@ export default function NotFound() {
               className="space-y-2 mt-4"
             >
               <h2 className="text-lg md:text-xl font-medium tracking-tight">
-                You&apos;ve reached an empty space.
+                {locale === 'id' ? 'Halaman ini tidak ditemukan.' : "You've reached an empty space."}
               </h2>
               <p className="text-[10px] md:text-xs tracking-[0.2em] uppercase text-foreground-muted opacity-70">
-                The page you are looking for does not exist
+                {locale === 'id' ? 'Alamat yang Anda buka tidak tersedia.' : 'The page you are looking for does not exist'}
               </p>
             </motion.div>
 
@@ -61,12 +64,12 @@ export default function NotFound() {
               className="mt-16"
             >
               <Link 
-                href="/"
+                href={`/${locale}`}
                 className="group relative flex min-h-11 items-center gap-5 px-8 py-4 border border-foreground/10 rounded-full hover:border-brand/40 transition-colors duration-300 sm:gap-8 sm:px-12"
               >
                 <ArrowLeftIcon />
                 <span className="text-[10px] tracking-[0.4em] uppercase font-bold group-hover:text-brand transition-colors">
-                  Go Back Home
+                  {locale === 'id' ? 'Kembali ke Beranda' : 'Go Back Home'}
                 </span>
               </Link>
             </motion.div>

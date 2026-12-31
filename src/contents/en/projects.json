@@ -126,7 +126,7 @@
       "title": "Nadi Bumi",
       "subtitle": "PHP-based environmental and resource data management",
       "concept": "Nadi Bumi is a PHP web project for managing environmental or resource-related records. It uses a MySQL or MariaDB database and server-rendered HTML, with CRUD operations, session handling, input validation, and dynamic content. The repository documents a local XAMPP setup; the earlier description of BMKG API integration is not supported by the available repository documentation.",
-      "stack": ["PHP", "BMKG API", "JSON Data Parsing", "Web Integration"],
+      "stack": ["PHP", "MySQL / MariaDB", "HTML", "CRUD"],
       "categories": ["Web Development", "Software Development"],
       "status": "Completed",
       "imageUrl": "/assets/nadi-bumi.webp",
@@ -146,7 +146,7 @@
         "features": ["GPX route import and navigation", "GPS ride recording", "Local ride history", "Team membership", "Activity sharing", "Local route-duration estimation"],
         "implementation": ["Flutter and Dart", "Drift for local ride data", "Supabase for account and cloud features", "KNN-based local route-duration estimation"]
       },
-      "imageUrl": "/assets/senapath.jpg",
+      "imageUrl": "/assets/senapath.webp",
       "githubUrl": "https://github.com/IvandryPage/senapath-app"
     },
     {

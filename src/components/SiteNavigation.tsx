@@ -1,6 +1,6 @@
 'use client'
 import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion'
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { useLocale, useTranslations } from 'next-intl'
 import { usePathname } from '@/i18n/routing'
 import { NAV_LINKS } from '@/contents/navigation'
@@ -19,6 +19,7 @@ function LocaleSwitch({
 
   return (
     <div
+      role="group"
       className={`flex shrink-0 items-center rounded-full border border-border/60 bg-background-surface/40 p-0.5 ${className}`}
       aria-label={locale === 'id' ? 'Pilih bahasa' : 'Choose language'}
     >
@@ -45,9 +46,12 @@ export function SiteNavigation() {
   const author = useTranslations('common.author')
   const locale = useLocale()
   const pathname = usePathname()
+  const sectionHref = (href: string) =>
+    pathname === '/' ? href : `/${locale}/${href}`
   const { scrollY } = useScroll()
   const [isScrolled, setIsScrolled] = useState(false)
   const [isOpen, setIsOpen] = useState(false)
+  const menuRef = useRef<HTMLDivElement>(null)
 
   const navScale = useTransform(scrollY, [0, 100], [1, 0.9])
   const navY = useTransform(scrollY, [0, 100], [0, 10])
@@ -56,6 +60,43 @@ export function SiteNavigation() {
     const unsub = scrollY.on('change', v => setIsScrolled(v > 50))
     return () => unsub()
   }, [scrollY])
+
+  useEffect(() => {
+    if (!isOpen) return
+
+    const previouslyFocused = document.activeElement as HTMLElement | null
+    const menu = menuRef.current
+    const focusableElements = menu?.querySelectorAll<HTMLElement>(
+      'a[href], button:not([disabled])',
+    )
+    focusableElements?.[0]?.focus()
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setIsOpen(false)
+        return
+      }
+
+      if (event.key !== 'Tab' || !focusableElements?.length) return
+      const first = focusableElements.item(0)
+      const last = focusableElements.item(focusableElements.length - 1)
+      if (!first || !last) return
+
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault()
+        last.focus()
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault()
+        first.focus()
+      }
+    }
+
+    document.addEventListener('keydown', handleKeyDown)
+    return () => {
+      document.removeEventListener('keydown', handleKeyDown)
+      previouslyFocused?.focus()
+    }
+  }, [isOpen])
 
   return (
     <>
@@ -83,7 +124,7 @@ export function SiteNavigation() {
             <div className="absolute inset-0 rounded-full opacity-[0.03] pointer-events-none" />
           )}
 
-          <motion.a href="#" className={`flex min-h-11 shrink-0 items-center text-[10px] font-bold text-foreground uppercase transition-[letter-spacing] duration-300 ${isScrolled ? 'tracking-[0.2em]' : 'tracking-[0.4em]'}`}>
+          <motion.a href={`/${locale}`} className={`flex min-h-11 shrink-0 items-center text-[10px] font-bold text-foreground uppercase transition-[letter-spacing] duration-300 ${isScrolled ? 'tracking-[0.2em]' : 'tracking-[0.4em]'}`}>
             {author('name')}<span className="text-brand">.</span>
           </motion.a>
 
@@ -92,7 +133,7 @@ export function SiteNavigation() {
             {NAV_LINKS.map(link => (
               <motion.a
                 key={link.id}
-                href={link.href}
+                href={sectionHref(link.href)}
                 className={`flex min-h-11 shrink-0 items-center py-1.5 text-[10px] tracking-widest uppercase text-foreground-secondary hover:text-brand transition-colors duration-200 rounded-full relative group ${isScrolled ? 'px-2' : 'px-4'}`}
               >
                 <span className="relative z-10">{t(link.id)}</span>
@@ -104,7 +145,13 @@ export function SiteNavigation() {
 
           <div className="flex items-center gap-2 md:hidden">
             <LocaleSwitch locale={locale} pathname={pathname} />
-            <button onClick={() => setIsOpen(true)} aria-label={t('works')} className="md:hidden flex h-11 w-11 items-center justify-center flex-col gap-1 px-2">
+            <button
+              onClick={() => setIsOpen(true)}
+              aria-label={locale === 'id' ? 'Buka menu navigasi' : 'Open navigation menu'}
+              aria-expanded={isOpen}
+              aria-controls={isOpen ? "site-menu" : undefined}
+              className="md:hidden flex h-11 w-11 items-center justify-center flex-col gap-1 px-2"
+            >
               <div className="w-4 h-px bg-brand" />
               <div className="w-4 h-px bg-foreground-muted" />
             </button>
@@ -115,6 +162,11 @@ export function SiteNavigation() {
       <AnimatePresence>
         {isOpen && (
           <motion.div
+            id="site-menu"
+            ref={menuRef}
+            role="dialog"
+            aria-modal="true"
+            aria-label={locale === 'id' ? 'Menu navigasi' : 'Navigation menu'}
             className="fixed inset-0 z-100 bg-background flex items-center justify-center"
             initial={{ clipPath: 'circle(0% at 90% 5%)' }}
             animate={{ clipPath: 'circle(150% at 90% 5%)' }}
@@ -132,7 +184,7 @@ export function SiteNavigation() {
               {NAV_LINKS.map((item, i) => (
                 <motion.a
                   key={item.id}
-                  href={item.href}
+                  href={sectionHref(item.href)}
                   onClick={() => setIsOpen(false)}
                   className="group relative overflow-hidden"
                   initial={{ y: 50, opacity: 0 }}

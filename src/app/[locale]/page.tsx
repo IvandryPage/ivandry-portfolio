@@ -6,7 +6,7 @@ import { ProjectsSection } from "@/sections/ProjectsSection";
 export default function Home() {
   return (
     <>
-      <main>
+      <main id="main-content">
         <HeroSection />
         
         <div id="works">

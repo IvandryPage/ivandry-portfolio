@@ -4,9 +4,11 @@ import { Metadata } from "next";
 export async function constructMetadata(locale: string): Promise<Metadata> {
   const isId = locale === 'id';
   
-  const title = "Galang Ivandry — Game & Software Developer";
+  const title = isId
+    ? "Galang Ivandry — Pengembang Game & Perangkat Lunak"
+    : "Galang Ivandry — Game & Software Developer";
   const description = isId 
-    ? "Portofolio Galang Ivandry, mahasiswa Sistem Informasi yang membangun game, aplikasi mobile, dan proyek web dengan C#, C++, Dart, Flutter, dan Unity."
+    ? "Portofolio Galang Ivandry, mahasiswa Sistem Informasi yang membuat game, aplikasi mobile, dan proyek web dengan C#, C++, Dart, Flutter, dan Unity."
     : "Portfolio of Galang Ivandry, an Information Systems student who builds games, mobile applications, and web projects with C#, C++, Dart, Flutter, and Unity.";
 
   return {
@@ -16,6 +18,13 @@ export async function constructMetadata(locale: string): Promise<Metadata> {
       template: `%s | Galang Ivandry`
     },
     description: description,
+    alternates: {
+      canonical: `/${locale}`,
+      languages: {
+        en: "/en",
+        id: "/id",
+      },
+    },
     keywords: [
       "Galang Ivandry", 
       "Ivandry", 
@@ -41,9 +50,9 @@ export async function constructMetadata(locale: string): Promise<Metadata> {
       siteName: "Galang Ivandry's Portfolio",
       images: [
         {
-          url: "/og-image.jpg",
-          width: 1200,
-          height: 630,
+          url: "/assets/og-image.jpg",
+          width: 1902,
+          height: 754,
           alt: "Galang Ivandry's Portfolio",
         },
       ],
@@ -53,7 +62,7 @@ export async function constructMetadata(locale: string): Promise<Metadata> {
       title: title,
       description: description,
       creator: "@ivandrypage",
-      images: ["/og-image.jpg"],
+      images: ["/assets/og-image.jpg"],
     },
     robots: {
       index: true,

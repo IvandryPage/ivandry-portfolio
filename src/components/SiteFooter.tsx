@@ -12,7 +12,9 @@ export function SiteFooter() {
   const currentYear = new Date().getFullYear()
   const MailIcon = FOOTER_DATA.email.icon
 
-  const scrollToTop = () => window.scrollTo({ top: 0, behavior: 'smooth' })
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
 
   const fadeInUp: Variants = {
     hidden: { opacity: 0, y: 20 },
@@ -97,14 +99,14 @@ export function SiteFooter() {
 
         {/* WATERMARK */}
         <div className="mt-24 pt-10 border-t border-border/10 overflow-hidden select-none pointer-events-none w-full">
-          <motion.h1 
+          <motion.p
             initial={{ y: "60%", opacity: 0 }} 
             whileInView={{ y: "0%", opacity: 0.05 }} 
             transition={{ duration: 1.5 }} 
             className="text-[18vw] font-bold leading-[0.7] tracking-[-0.08em] text-foreground text-center whitespace-nowrap uppercase outline-none"
           >
             {author('name')}
-          </motion.h1>
+          </motion.p>
         </div>
 
         {/* BOTTOM BAR */}

@@ -43,6 +43,12 @@ export default async function LocaleLayout({
         className={`${fontClasses} antialiased min-h-screen bg-background text-foreground`}
       >
         <NextIntlClientProvider messages={messages}>
+          <a
+            href="#main-content"
+            className="sr-only z-[100] bg-brand px-4 py-3 text-brand-foreground focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+          >
+            {locale === "id" ? "Lewati ke konten utama" : "Skip to main content"}
+          </a>
           <SiteNavigation />
           {children}
         </NextIntlClientProvider>

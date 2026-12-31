@@ -4,27 +4,16 @@ import Link from "next/link";
 import { hasLocale } from "next-intl";
 import { routing } from "@/i18n/routing";
 import type { Project } from "@/types/project.types";
+import projectsEn from "@/contents/en/projects.json";
+import { projectCategoryLabel } from "@/lib/projectCategoryLabel";
 
 type PageProps = {
   params: Promise<{ locale: string; id: string }>;
 };
 
 export function generateStaticParams() {
-  const projects = [
-    "lab-jif",
-    "verdict",
-    "chronicle-log",
-    "pixelated-journal",
-    "recrafted",
-    "raivfy",
-    "terahub",
-    "nadi-bumi",
-    "senapath",
-    "mizanaa",
-  ];
-
   return routing.locales.flatMap((locale) =>
-    projects.map((id) => ({ locale, id })),
+    projectsEn.projects.map(({ id }) => ({ locale, id })),
   );
 }
 
@@ -38,8 +27,39 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!project) return {};
 
   return {
-    title: `${project.title} — Galang Ivandry`,
+    title: project.title,
     description: project.subtitle,
+    alternates: {
+      canonical: `/${locale}/projects/${id}`,
+      languages: {
+        en: `/en/projects/${id}`,
+        id: `/id/projects/${id}`,
+      },
+    },
+    openGraph: {
+      type: "website",
+      locale: locale === "id" ? "id_ID" : "en_US",
+      url: `https://ivandrypage.vercel.app/${locale}/projects/${id}`,
+      title: `${project.title} — Galang Ivandry`,
+      description: project.subtitle,
+      siteName: "Galang Ivandry's Portfolio",
+      images: [{
+        url: "/assets/og-image.jpg",
+        width: 1902,
+        height: 754,
+        alt: `${project.title} — Galang Ivandry`,
+      }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${project.title} — Galang Ivandry`,
+      description: project.subtitle,
+      creator: "@ivandrypage",
+      images: [{
+        url: "/assets/og-image.jpg",
+        alt: `${project.title} — Galang Ivandry`,
+      }],
+    },
   };
 }
 
@@ -55,16 +75,16 @@ export default async function ProjectDetailPage({ params }: PageProps) {
   const isId = locale === "id";
   const labels = isId
     ? {
-        back: "Kembali ke Arsip Karya",
-        overview: "Ringkasan",
-        context: "Konteks dan Tujuan",
-        contribution: "Kontribusi Saya",
-        features: "Fitur Utama",
-        implementation: "Implementasi Teknis",
-        challenges: "Tantangan dan Keputusan",
+        back: "Kembali ke daftar proyek",
+        overview: "Tentang proyek",
+        context: "Latar belakang",
+        contribution: "Peran saya",
+        features: "Fitur yang tersedia",
+        implementation: "Cara kerja",
+        challenges: "Tantangan",
         status: "Status",
-        repository: "Repositori",
-        visit: "Kunjungi Proyek",
+        repository: "Lihat kode",
+        visit: "Buka proyek",
       }
     : {
         back: "Back to Selected Works",
@@ -85,7 +105,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
   ];
 
   return (
-    <main className="min-h-screen overflow-x-hidden bg-background px-5 pb-20 pt-28 sm:px-6 md:px-12 md:pb-24 md:pt-32 lg:px-24">
+    <main id="main-content" className="min-h-screen overflow-x-hidden bg-background px-5 pb-20 pt-28 sm:px-6 md:px-12 md:pb-24 md:pt-32 lg:px-24">
       <article className="mx-auto max-w-5xl">
         <Link
           href={`/${locale}/#works`}
@@ -101,7 +121,7 @@ export default async function ProjectDetailPage({ params }: PageProps) {
                 key={category}
                 className="rounded-full border border-border bg-background-surface px-3 py-1.5 text-[9px] uppercase tracking-[0.14em] text-foreground-secondary"
               >
-                {category}
+                {projectCategoryLabel(category, locale)}
               </span>
             ))}
             {project.status && (

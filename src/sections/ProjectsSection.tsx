@@ -5,6 +5,7 @@ import type { Project, ProjectCategory } from "@/types/project.types";
 import Image from "next/image";
 import Link from "next/link";
 import { useLocale, useTranslations } from "next-intl";
+import { projectCategoryLabel } from "@/lib/projectCategoryLabel";
 
 function ProjectItem({ project, index }: { project: Project; index: number }) {
   const t = useTranslations('projects.interface'); // Ambil namespace interface
@@ -42,8 +43,9 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
           >
             <Image
               src={project.imageUrl}
-              alt={project.title}
+              alt=""
               fill
+              sizes="100vw"
               className="object-cover"
             />
             <div className="absolute inset-0 bg-background/30" />
@@ -81,7 +83,7 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
                   key={category}
                   className="rounded-full border border-border bg-background/20 px-3 py-1.5 text-[9px] uppercase tracking-[0.14em] text-foreground-secondary"
                 >
-                  {category}
+                  {projectCategoryLabel(category, locale)}
                 </span>
               ))}
               {project.status && (
@@ -94,7 +96,7 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
 
           <div className="grid md:grid-cols-2 gap-8 md:gap-12 pt-6 md:pt-10 border-t border-border/10">
             <div className="space-y-4">
-               <h4 className="text-[9px] tracking-[0.2em] uppercase text-foreground-muted font-bold">{t('conceptLabel')}</h4>
+               <h3 className="text-[9px] tracking-[0.2em] uppercase text-foreground-muted font-bold">{t('conceptLabel')}</h3>
                <p className="max-w-xl text-sm leading-7 md:leading-relaxed text-foreground-secondary">
                  {project.concept}
                </p>
@@ -144,10 +146,10 @@ export function ProjectsSection() {
 
   const categories = [
     { id: "all", label: locale === "id" ? "Semua" : "All" },
-    { id: "Game Development", label: locale === "id" ? "Pengembangan Game" : "Game Development" },
-    { id: "Mobile Development", label: locale === "id" ? "Pengembangan Mobile" : "Mobile Development" },
-    { id: "Software Development", label: locale === "id" ? "Pengembangan Perangkat Lunak" : "Software Development" },
-    { id: "Web Development", label: locale === "id" ? "Pengembangan Web" : "Web Development" },
+    { id: "Game Development", label: locale === "id" ? "Game" : "Game Development" },
+    { id: "Mobile Development", label: locale === "id" ? "Aplikasi Mobile" : "Mobile Development" },
+    { id: "Software Development", label: locale === "id" ? "Software" : "Software Development" },
+    { id: "Web Development", label: locale === "id" ? "Web" : "Web Development" },
   ];
 
   const filteredProjects = activeCategory === "all"
