@@ -4,21 +4,22 @@
     "meta": "Dossier — 02"
   },
   "hero": {
-    "overline": "Logical Foundations",
-    "title": "Obsessed with the <br></br> <serif>mechanics</serif> behind the <brand>interfaces.</brand>"
+    "overline": "Professional Profile",
+    "title": "Building interactive systems <br></br> <serif>and practical</serif> <brand>software.</brand>"
   },
   "identityBrief": [
-    { "label": "Subject", "value": "Galang Ivandry" },
-    { "label": "Education", "value": "Information Systems" }
+    { "label": "Name", "value": "Galang Ivandry" },
+    { "label": "Education", "value": "Information Systems Student" },
+    { "label": "Focus", "value": "Game & Software Development" }
   ],
   "philosophy": {
     "competencies": {
       "label": "Technical Stack",
-      "items": ["C#", "C++", "Dart", "SQL", "JavaScript", "PHP", "Unity", "Unity 6", "URP", "Flutter", "Supabase", "Drift", "Firebase", "SQLite", "Provider", "Next.js", "React", "TypeScript", "MySQL", "Tailwind CSS", "Git", "GitHub", "Git LFS", "Figma", "Blender"]
+      "items": ["C#", "C++", "Dart", "SQL", "JavaScript", "PHP", "Unity", "Unity 6", "URP", "Flutter", "Supabase", "Drift", "Firebase", "SQLite", "Provider", "Next.js", "React", "TypeScript", "MySQL", "Tailwind CSS", "Git", "GitHub", "Git LFS"]
     },
     "principles": {
       "label": "Operational Drive",
-      "items": ["Gameplay Programming", "Object-Oriented Programming", "Data Structures and Algorithms", "Mobile Application Development", "Database Design", "REST API Integration", "UI Development", "Software Architecture", "Problem Solving", "Collaborative Development"]
+      "items": ["Gameplay Programming", "Object-Oriented Programming", "Data Structures and Algorithms", "Mobile Application Development", "Database Design", "REST API Integration", "Web Development", "Problem Solving", "Collaborative Development"]
     }
   },
   "experiences": [
@@ -26,37 +27,37 @@
       "period": "2025 — Present",
       "position": "Laboratory Assistant",
       "institution": "UPN 'Veteran' Yogyakarta",
-      "description": "Mentoring in Programming Fundamentals, Algorithm & Data Structures, and Web Programming. Bridging the gap between abstract algorithmic theory and practical software implementation."
+      "description": "Assist students in Programming Fundamentals, Algorithms and Data Structures, and Web Programming through explanations, exercises, and practical debugging support."
     },
     {
       "period": "2026 — Present",
       "position": "Mentor of Frontend Developer",
       "institution": "Code124",
-      "description": "Mentored students in learning React fundamentals, guiding them from beginner to beginner–intermediate level through hands-on projects and practical frontend development exercises. Covered core concepts such as components, props, state management, event handling, reusable UI structures, and modern frontend development workflows."
+      "description": "Mentor students learning React through hands-on projects. The sessions cover components, props, state management, event handling, reusable UI structures, and frontend development workflows."
     },
     {
       "period": "2025 — 2026",
-      "position": "Head Divison of Frontend Developer",
+      "position": "Head of Frontend Development",
       "institution": "Code124",
-      "description": "Architecting the visual and functional layers for the Code124 platform and official HIMASISFO web ecosystem. Prioritizing component modularity and low-latency user interactions."
+      "description": "Led frontend development for the Code124 platform and HIMASISFO web ecosystem, organizing components and collaborating on interface implementation."
     },
     {
-      "period": "2025 — 2026",
+      "period": "2025 — Present",
       "position": "Academic & Professional Staff",
       "institution": "HIMASISFO UPNVYK",
-      "description": "Coordinating strategic educational forums for laboratory assistants. Responsible for technical copywriting and designing educational briefs for Information Systems content, ensuring complex topics are accessible to a wider audience."
+      "description": "Coordinate educational forums for laboratory assistants and prepare technical briefs that make Information Systems topics easier to understand."
     },
     {
       "period": "2024 — Present",
       "position": "Independent Logistics Partner",
       "institution": "ShopeeFood",
-      "description": "Navigating real-time logistical challenges. This role serves as a testament to operational resilience and financial independence while maintaining a rigorous technical learning curve."
+      "description": "Handle time-sensitive delivery assignments while managing routes, order updates, and customer coordination."
     },
     {
       "period": "2023 — 2024",
       "position": "Retail Operations",
       "institution": "Indomaret Group",
-      "description": "Executed high-velocity retail operations and inventory auditing. Cultivated foundational professional discipline and crisis management in a high-pressure environment."
+      "description": "Supported daily retail operations, customer service, and inventory checks in a high-volume work environment."
     }
   ]
 }

@@ -4,21 +4,22 @@
     "meta": "Berkas — 02"
   },
   "hero": {
-    "overline": "Landasan Logika",
-    "title": "Terobsesi pada <br></br> <serif>mekanisme</serif> di balik sebuah <brand>antarmuka.</brand>"
+    "overline": "Profil Profesional",
+    "title": "Membangun sistem interaktif <br></br> <serif>dan perangkat lunak</serif> <brand>yang praktis.</brand>"
   },
   "identityBrief": [
-    { "label": "Subjek", "value": "Galang Ivandry" },
-    { "label": "Latar Belakang", "value": "Sistem Informasi" }
+    { "label": "Nama", "value": "Galang Ivandry" },
+    { "label": "Latar Belakang", "value": "Mahasiswa Sistem Informasi" },
+    { "label": "Fokus", "value": "Pengembangan Game & Perangkat Lunak" }
   ],
   "philosophy": {
     "competencies": {
       "label": "Kapabilitas Teknis",
-      "items": ["C#", "C++", "Dart", "SQL", "JavaScript", "PHP", "Unity", "Unity 6", "URP", "Flutter", "Supabase", "Drift", "Firebase", "SQLite", "Provider", "Next.js", "React", "TypeScript", "MySQL", "Tailwind CSS", "Git", "GitHub", "Git LFS", "Figma", "Blender"]
+      "items": ["C#", "C++", "Dart", "SQL", "JavaScript", "PHP", "Unity", "Unity 6", "URP", "Flutter", "Supabase", "Drift", "Firebase", "SQLite", "Provider", "Next.js", "React", "TypeScript", "MySQL", "Tailwind CSS", "Git", "GitHub", "Git LFS"]
     },
     "principles": {
       "label": "Prinsip Kerja",
-      "items": ["Pemrograman Gameplay", "Pemrograman Berorientasi Objek", "Struktur Data dan Algoritma", "Pengembangan Aplikasi Mobile", "Perancangan Basis Data", "Integrasi REST API", "Pengembangan UI", "Arsitektur Perangkat Lunak", "Pemecahan Masalah", "Pengembangan Kolaboratif"]
+      "items": ["Pemrograman Gameplay", "Pemrograman Berorientasi Objek", "Struktur Data dan Algoritma", "Pengembangan Aplikasi Mobile", "Perancangan Basis Data", "Integrasi REST API", "Pengembangan Web", "Pemecahan Masalah", "Pengembangan Kolaboratif"]
     }
   },
   "experiences": [
@@ -26,37 +27,37 @@
       "period": "2025 — Sekarang",
       "position": "Asisten Laboratorium",
       "institution": "UPN 'Veteran' Yogyakarta",
-      "description": "Mentor untuk Dasar Pemrograman, Algoritma & Struktur Data, dan Pemrograman Web. Menjembatani teori algoritma abstrak dengan implementasi perangkat lunak praktis."
+      "description": "Membantu mahasiswa memahami Dasar Pemrograman, Algoritma dan Struktur Data, serta Pemrograman Web melalui penjelasan, latihan, dan pendampingan debugging."
     },
     {
       "period": "2026 — Sekarang",
       "position": "Mentor Frontend Developer",
       "institution": "Code124",
-      "description": "Membimbing peserta dalam mempelajari fundamental React dari tingkat beginner hingga beginner–intermediate melalui praktik langsung dan project-based learning. Materi mencakup konsep inti seperti component, props, state management, event handling, struktur UI reusable, serta workflow modern dalam pengembangan frontend."
+      "description": "Membimbing peserta mempelajari React melalui project langsung. Materi mencakup komponen, props, state management, event handling, struktur UI reusable, dan alur kerja pengembangan frontend."
     },
     {
       "period": "2025 — 2026",
       "position": "Kepala Divisi Frontend Developer",
       "institution": "Code124",
-      "description": "Merancang lapisan visual dan fungsional untuk platform Code124 serta ekosistem web HIMASISFO. Fokus pada modularitas komponen dan interaksi pengguna yang responsif."
+      "description": "Memimpin pengembangan frontend untuk platform Code124 dan ekosistem web HIMASISFO, sambil mengatur komponen dan berkolaborasi dalam implementasi antarmuka."
     },
     {
       "period": "2025 — Sekarang",
-      "position": "Staff Akademik & Profesional",
+      "position": "Staf Akademik & Profesional",
       "institution": "HIMASISFO UPNVYK",
-      "description": "Penanggung jawab forum edukasi strategis bagi asisten laboratorium. Bertanggung jawab atas technical copywriting dan penyusunan brief konten edukasi Sistem Informasi, guna menerjemahkan konsep teknis menjadi konten yang mudah dipahami."
+      "description": "Mengkoordinasikan forum edukasi untuk asisten laboratorium dan menyusun brief teknis agar materi Sistem Informasi lebih mudah dipahami."
     },
     {
       "period": "2024 — Sekarang",
       "position": "Independent Logistics Partner",
       "institution": "ShopeeFood",
-      "description": "Navigasi logistik real-time dan manajemen operasional. Peran ini adalah bukti ketahanan kerja dan kemandirian finansial sembari tetap mengejar penguasaan teknis."
+      "description": "Menangani penugasan pengiriman berbasis waktu sekaligus mengelola rute, pembaruan pesanan, dan koordinasi dengan pelanggan."
     },
     {
       "period": "2023 — 2024",
       "position": "Retail Operations",
       "institution": "Indomaret Group",
-      "description": "Menangani operasional ritel berkecepatan tinggi dan audit inventaris. Mengasah disiplin profesional dasar dan manajemen krisis di lingkungan kerja yang dinamis."
+      "description": "Mendukung operasional ritel harian, layanan pelanggan, dan pengecekan inventaris di lingkungan kerja berkapasitas tinggi."
     }
   ]
 }

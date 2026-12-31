@@ -4,10 +4,10 @@ import { Metadata } from "next";
 export async function constructMetadata(locale: string): Promise<Metadata> {
   const isId = locale === 'id';
   
-  const title = "Galang Ivandry — Frontend Developer & Information Systems Student";
+  const title = "Galang Ivandry — Game & Software Developer";
   const description = isId 
-    ? "Portofolio profesional Galang Ivandry, mahasiswa Sistem Informasi UPNVYK dan Frontend & Game Developer yang fokus pada arsitektur web kreatif dan sistem logika."
-    : "Professional portfolio of Galang Ivandry, an Information Systems student at UPNVYK and Frontend Developer & Game specializing in creative web architecture and system logic.";
+    ? "Portofolio Galang Ivandry, mahasiswa Sistem Informasi yang membangun game, aplikasi mobile, dan proyek web dengan C#, C++, Dart, Flutter, dan Unity."
+    : "Portfolio of Galang Ivandry, an Information Systems student who builds games, mobile applications, and web projects with C#, C++, Dart, Flutter, and Unity.";
 
   return {
     metadataBase: new URL("https://ivandrypage.vercel.app"),
@@ -19,13 +19,15 @@ export async function constructMetadata(locale: string): Promise<Metadata> {
     keywords: [
       "Galang Ivandry", 
       "Ivandry", 
-      "Frontend Developer Yogyakarta", 
+      "Game Developer Yogyakarta",
+      "Software Developer Yogyakarta",
       "Sistem Informasi UPNVYK", 
       "Information Systems Student", 
       "Web Developer Indonesia",
-      "React Engineer",
-      "Next.js Developer",
-      "C++ Developer"
+      "Unity Developer",
+      "Flutter Developer",
+      "C++ Developer",
+      "C# Developer"
     ],
     authors: [{ name: "Galang Ivandry" }],
     creator: "Galang Ivandry",

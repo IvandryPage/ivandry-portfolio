@@ -7,16 +7,24 @@
     "projectIndexPrefix": "Project",
     "conceptLabel": "Concept",
     "actions": {
-      "releases": "Releases",
+      "releases": "Visit",
       "source": "Repository"
     }
   },
   "projects": [
     {
+      "id": "lab-jif",
+      "title": "Lab JIF",
+      "subtitle": "Visual Studio Code extension for the Lab JIF workspace",
+      "concept": "Lab JIF is a professional Visual Studio Code extension published on the VS Code Marketplace. I developed the extension for Lab JIF, but the source code is covered by an NDA and is not publicly available. The project is included here to document the publicly visible work without disclosing restricted implementation details.",
+      "stack": ["Visual Studio Code", "Extension Development"],
+      "liveUrl": "https://marketplace.visualstudio.com/items?itemName=lab-jif.lab-jif"
+    },
+    {
       "id": "verdict",
       "title": "Verdict",
-      "subtitle": "Collaborative narrative courtroom game with evidence-driven logic",
-      "concept": "A GEMASTIK 2026 submission developed collaboratively by Team Ø. Built with Unity 6 and C#, Verdict is a data-driven courtroom experience with modular gameplay systems and ScriptableObject-based content. The current vertical slice implements witness testimony, cross-examination, evidence presentation, contradiction detection, penalties, and dynamic courtroom progression. Crime scene investigation and case-theory construction are represented as planned investigation scope.",
+      "subtitle": "Collaborative courtroom game built around evidence and argument",
+      "concept": "Verdict is a collaborative Team Ø project submitted to GEMASTIK 2026. It is a Unity 6 game where players investigate testimony and evidence, identify contradictions, and present logical arguments in court. The documented current vertical slice covers witness statements, cross-examination, evidence presentation, penalties, contradiction detection, and courtroom progression. Crime scene investigation and case-theory construction are planned investigation features. My individual contributions within the team require confirmation.",
       "stack": ["Unity 6", "C#", "URP", "ScriptableObjects", "Git", "Git LFS"],
       "imageUrl": "/assets/verdict.png",
       "githubUrl": "https://github.com/IvandryPage/verdict"
@@ -24,8 +32,8 @@
     {
       "id": "chronicle-log",
       "title": "Chronicle Log",
-      "subtitle": "Knowledge sanctuary with memory-keyed access logic",
-      "concept": "A radical departure from conventional digital storage. Chronicle Log replaces visual navigation with a 'Memory-Locked' gateway, where data remains invisible until retrieved via exact taxonomic keys. It is a system designed for absolute privacy, ensuring that information is protected solely by the user’s cognitive recall.",
+      "subtitle": "Personal knowledge log with local data storage",
+      "concept": "Chronicle Log is a personal knowledge application for storing and retrieving information privately on a device. It uses .NET MAUI and C#, with SQLite for local persistence and application-level encryption for protected records. The repository emphasizes a memory-keyed access concept; available documentation should be consulted for the exact implementation status.",
       "stack": [".NET MAUI", "C#", "SQLite", "Encryption"],
       "imageUrl": "/assets/chronicle-log.webp",
       "liveUrl": "https://github.com/IvandryPage/chronicle-log/releases/tag/v1.2.0",
@@ -34,8 +42,8 @@
     {
       "id": "pixelated-journal",
       "title": "Pixelated",
-      "subtitle": "A technical journal of C++ evolution and game systems",
-      "concept": "A chronological archive documenting the transition from high-level abstractions to low-level mastery. Pixelated serves as a systematic record of deciphering ECS architectures and render loops, preserving the friction of the learning process as a foundational resource for future system development.",
+      "subtitle": "A learning archive for C++, SFML, and game systems",
+      "concept": "Pixelated is a personal C++ development archive that documents experiments in game programming and engine fundamentals. It includes SFML-based work, render-loop and system experiments, technical notes, and an Unreal Engine learning roadmap. This project records learning progress rather than presenting a single finished game.",
       "stack": ["C++", "SFML", "ECS Architecture"],
       "imageUrl": "/assets/pixelated.webp",
       "githubUrl": "https://github.com/IvandryPage/pixelated"
@@ -43,8 +51,8 @@
     {
       "id": "recrafted",
       "title": "Recrafted",
-      "subtitle": "Behavioral simulation of academic pressure and imposter syndrome",
-      "concept": "A raw, interactive exploration of psychological weight within an academic environment. Built as a terminal-based narrative engine, Recrafted utilizes complex decision branching to simulate the 'logic of emotion.' By stripping away visual distractions, it forces players to navigate the internal dilemmas that define self-worth.",
+      "subtitle": "Terminal narrative about academic pressure and personal doubt",
+      "concept": "Recrafted is a C++ terminal narrative project that explores academic pressure through player choices. Its branching dialogue presents dilemmas and consequences without a graphical interface. The project demonstrates narrative design and decision logic in a focused command-line format.",
       "stack": ["C++", "Terminal-UI", "Branching Logic", "Narrative Design"],
       "imageUrl": "/assets/recrafted.webp",
       "liveUrl": "https://github.com/IvandryPage/recrafted/releases/tag/v1.0.0",
@@ -53,8 +61,8 @@
     {
       "id": "raivfy",
       "title": "RAiVFY",
-      "subtitle": "Low-level music engine built on custom data structures",
-      "concept": "A deep dive into fundamental computer science, bypassing standard libraries to implement raw Data Structures. From Doubly Linked Lists for playlist management to Stack-based 'Undo' operations, this project demonstrates the rigorous logic required to manage data flow efficiently within memory-constrained environments.",
+      "subtitle": "Terminal playlist manager implementing core data structures",
+      "concept": "RAiVFY is an academic C++ final project for the Algorithm and Data Structures practicum, developed with Muhammad Rafid Habibi. The terminal application manages a playlist and uses fundamental algorithms and data organization for adding, deleting, searching, sorting, and traversing entries. It focuses on applying course concepts directly rather than relying on a GUI framework.",
       "stack": ["C++", "DSA", "Memory Management"],
       "imageUrl": "/assets/raivfy.webp",
       "githubUrl": "https://github.com/IvandryPage/praktikum-algo-project"
@@ -62,8 +70,8 @@
     {
       "id": "terahub",
       "title": "TeraHub",
-      "subtitle": "Database-driven architecture for digital asset commerce",
-      "concept": "A functional exploration of the relationship between relational databases and user interfaces. TeraHub serves as a prototype for gaming marketplaces, demonstrating the core logic of CRUD operations and inventory management using PHP and MySQL without the abstraction of modern frameworks.",
+      "subtitle": "Web programming final project for resource management",
+      "concept": "TeraHub is a PHP and MySQL web application developed for an academic final assessment, together with Muhammad Rafid Habibi. It implements create, read, update, and delete operations for digital resources, with session handling, server-side validation, and server-rendered interfaces.",
       "stack": ["PHP", "MySQL", "Relational DB"],
       "imageUrl": "/assets/terahub.webp",
       "githubUrl": "https://github.com/IvandryPage/praktikum-web-project"
@@ -71,8 +79,8 @@
     {
       "id": "nadi-bumi",
       "title": "Nadi Bumi",
-      "subtitle": "A real-time disaster information and education portal",
-      "concept": "Bridging the gap between raw seismic data and public awareness. Nadi Bumi is an educational platform that integrates real-time data from the BMKG API to provide up-to-date disaster alerts. Built with PHP, the project focuses on transforming complex geological data into an accessible interface, serving as a critical information hub for natural disaster preparedness.",
+      "subtitle": "PHP-based environmental and resource data management",
+      "concept": "Nadi Bumi is a PHP web project for managing environmental or resource-related records. It uses a MySQL or MariaDB database and server-rendered HTML, with CRUD operations, session handling, input validation, and dynamic content. The repository documents a local XAMPP setup; the earlier description of BMKG API integration is not supported by the available repository documentation.",
       "stack": ["PHP", "BMKG API", "JSON Data Parsing", "Web Integration"],
       "imageUrl": "/assets/nadi-bumi.webp",
       "githubUrl": "https://github.com/IvandryPage/nadi-bumi"
@@ -80,8 +88,8 @@
     {
       "id": "senapath",
       "title": "Senapath",
-      "subtitle": "Flutter cycling companion for route planning and ride tracking",
-      "concept": "A final project for Mobile Application Programming that brings cycling activity, route planning, and rider communities into one mobile platform. Senapath uses Flutter and Dart with Drift for local ride data, Supabase for cloud integration, and GPS-based tracking. It supports GPX route import and navigation, cycling history, team participation, activity sharing, and local K-Nearest Neighbors (KNN) duration estimation.",
+      "subtitle": "Flutter cycling app for route guidance and ride history",
+      "concept": "Senapath is a Flutter mobile project for cycling activity. It uses GPS and local GPX route data, Drift for local ride history, and Supabase for account and cloud features. Repository documentation confirms route import and navigation, ride recording, team membership, activity sharing, local KNN route-duration estimation, and profile synchronization.",
       "stack": ["Flutter", "Dart", "Supabase", "Drift", "GPS", "KNN"],
       "imageUrl": "/assets/senapath.jpg",
       "githubUrl": "https://github.com/IvandryPage/senapath-app"
@@ -89,8 +97,8 @@
     {
       "id": "mizanaa",
       "title": "Mizanaa",
-      "subtitle": "Personal expense tracker for transactions, analysis, and planning",
-      "concept": "A final project for Mobile Programming Practicum that provides personal financial tracking with a structured local-first approach. Mizanaa uses Flutter, Dart, SQLite, and shared preferences, with Provider for app state, Firebase for authentication and cloud-related services, and Firestore synchronization. The app includes transaction categories, financial analysis and reports, a calendar, recurring transactions, and notification services.",
+      "subtitle": "Flutter expense tracker with local and cloud-connected features",
+      "concept": "Mizanaa is an academic Flutter project for personal expense management. Its repository contains transaction and analysis screens, a calendar, local SQLite and preferences storage, Provider state management, recurring-transaction services, notifications, and Firebase or Firestore configuration. The README does not provide a complete feature-status summary, so individual capabilities are presented as implemented areas rather than verified end-user outcomes.",
       "stack": ["Flutter", "Dart", "SQLite", "Firebase", "Provider", "Notifications"],
       "imageUrl": "/assets/mizanaa.png",
       "githubUrl": "https://github.com/IvandryPage/mizanaa"

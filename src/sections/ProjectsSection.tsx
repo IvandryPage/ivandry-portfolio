@@ -25,28 +25,31 @@ function ProjectItem({ project, index }: { project: Project; index: number }) {
   const imgScale = useTransform(smoothProgress, [1, 0.5, 1], [1.1, 1, 1.1]);
   const saturation = useTransform(smoothProgress, [0.2, 0.4, 0.6, 0.8], [0, 1, 1, 0]);
   const imgOpacity = useTransform(smoothProgress, [0, 0.25, 0.75, 1], [0.2, 0.6, 0.6, 0.2]);
+  const imageFilter = useTransform(saturation, (s) => `grayscale(${1 - s}) saturate(${s}) brightness(0.55)`);
 
   return (
     <section ref={ref} className="relative h-[120vh] flex items-center overflow-hidden">
-      <div className="absolute inset-0 w-full h-full z-0">
-        <motion.div 
-          style={{ 
-            scale: imgScale,
-            filter: useTransform(saturation, (s) => `grayscale(${1 - s}) saturate(${s}) brightness(0.55)`),
-            opacity: imgOpacity
-          }}
-          className="relative w-full h-full"
-        >
-          <Image 
-            src={project.imageUrl || ""} 
-            alt={project.title} 
-            fill 
-            className="object-cover"
-          />
-          <div className="absolute inset-0 bg-background/30" />
-          <div className="absolute inset-0 bg-linear-to-b from-background via-transparent to-background" />
-        </motion.div>
-      </div>
+      {project.imageUrl && (
+        <div className="absolute inset-0 w-full h-full z-0">
+          <motion.div
+            style={{
+              scale: imgScale,
+              filter: imageFilter,
+              opacity: imgOpacity
+            }}
+            className="relative w-full h-full"
+          >
+            <Image
+              src={project.imageUrl}
+              alt={project.title}
+              fill
+              className="object-cover"
+            />
+            <div className="absolute inset-0 bg-background/30" />
+            <div className="absolute inset-0 bg-linear-to-b from-background via-transparent to-background" />
+          </motion.div>
+        </div>
+      )}
 
       <motion.div 
         style={{ opacity: contentOpacity, y: contentY }}
