@@ -14,11 +14,11 @@
   "philosophy": {
     "competencies": {
       "label": "Kapabilitas Teknis",
-      "items": ["Git", "C++", "C#", "Next.js", "React", "TypeScript", "MySQL", "PHP", "Tailwind CSS", "Figma", "Blender", "Linux Shell"]
+      "items": ["C#", "C++", "Dart", "SQL", "JavaScript", "PHP", "Unity", "Unity 6", "URP", "Flutter", "Supabase", "Drift", "Firebase", "SQLite", "Provider", "Next.js", "React", "TypeScript", "MySQL", "Tailwind CSS", "Git", "GitHub", "Git LFS", "Figma", "Blender"]
     },
     "principles": {
       "label": "Prinsip Kerja",
-      "items": ["Prinsip Fundamental", "Disiplin Kerja Mendalam", "Sistematis", "Integritas Arsitektur"]
+      "items": ["Pemrograman Gameplay", "Pemrograman Berorientasi Objek", "Struktur Data dan Algoritma", "Pengembangan Aplikasi Mobile", "Perancangan Basis Data", "Integrasi REST API", "Pengembangan UI", "Arsitektur Perangkat Lunak", "Pemecahan Masalah", "Pengembangan Kolaboratif"]
     }
   },
   "experiences": [

@@ -14,11 +14,11 @@
   "philosophy": {
     "competencies": {
       "label": "Technical Stack",
-      "items": ["Git", "C++", "C#", "Next.js", "React", "TypeScript", "MySQL", "PHP", "Tailwind CSS", "Figma", "Blender", "Linux Shell"]
+      "items": ["C#", "C++", "Dart", "SQL", "JavaScript", "PHP", "Unity", "Unity 6", "URP", "Flutter", "Supabase", "Drift", "Firebase", "SQLite", "Provider", "Next.js", "React", "TypeScript", "MySQL", "Tailwind CSS", "Git", "GitHub", "Git LFS", "Figma", "Blender"]
     },
     "principles": {
       "label": "Operational Drive",
-      "items": ["First-Principles Thinking", "Deep Work Discipline", "Systematic Learning", "Architectural Integrity"]
+      "items": ["Gameplay Programming", "Object-Oriented Programming", "Data Structures and Algorithms", "Mobile Application Development", "Database Design", "REST API Integration", "UI Development", "Software Architecture", "Problem Solving", "Collaborative Development"]
     }
   },
   "experiences": [

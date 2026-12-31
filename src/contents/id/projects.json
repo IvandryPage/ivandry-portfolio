@@ -13,6 +13,15 @@
   },
   "projects": [
     {
+      "id": "verdict",
+      "title": "Verdict",
+      "subtitle": "Game pengadilan naratif kolaboratif berbasis penalaran bukti",
+      "concept": "Proyek GEMASTIK 2026 yang dikembangkan secara kolaboratif oleh Team Ø. Dibangun dengan Unity 6 dan C#, Verdict merupakan pengalaman pengadilan naratif berbasis data dengan sistem gameplay modular dan konten berarsitektur ScriptableObject. Vertical slice saat ini mencakup kesaksian saksi, pemeriksaan silang, presentasi bukti, deteksi kontradiksi, sistem penalti, dan progres pengadilan dinamis. Eksplorasi TKP serta konstruksi teori kasus tercatat sebagai ruang lingkup investigasi yang direncanakan.",
+      "stack": ["Unity 6", "C#", "URP", "ScriptableObjects", "Git", "Git LFS"],
+      "imageUrl": "/assets/verdict.png",
+      "githubUrl": "https://github.com/IvandryPage/verdict"
+    },
+    {
       "id": "chronicle-log",
       "title": "Chronicle Log",
       "subtitle": "Brankas pengetahuan berbasis akses taksonomi memori",
@@ -67,6 +76,24 @@
       "stack": ["PHP", "API BMKG", "JSON Parsing", "Web Integration"],
       "imageUrl": "/assets/nadi-bumi.webp",
       "githubUrl": "https://github.com/IvandryPage/nadi-bumi"
+    },
+    {
+      "id": "senapath",
+      "title": "Senapath",
+      "subtitle": "Pendamping bersepeda berbasis Flutter untuk rute dan pelacakan perjalanan",
+      "concept": "Proyek akhir Mata Kuliah Pemrograman Aplikasi Mobile yang menggabungkan aktivitas bersepeda, perencanaan rute, dan komunitas pengendara dalam satu platform mobile. Senapath dibangun dengan Flutter dan Dart, menggunakan Drift untuk penyimpanan data perjalanan lokal serta Supabase untuk integrasi cloud. Aplikasi mendukung pelacakan berbasis GPS, impor dan navigasi rute GPX, riwayat aktivitas, keikutsertaan dalam tim, berbagi aktivitas, serta estimasi durasi lokal menggunakan K-Nearest Neighbors (KNN).",
+      "stack": ["Flutter", "Dart", "Supabase", "Drift", "GPS", "KNN"],
+      "imageUrl": "/assets/senapath.jpg",
+      "githubUrl": "https://github.com/IvandryPage/senapath-app"
+    },
+    {
+      "id": "mizanaa",
+      "title": "Mizanaa",
+      "subtitle": "Pencatat pengeluaran pribadi untuk transaksi, analisis, dan perencanaan",
+      "concept": "Proyek akhir Praktikum Pemrograman Mobile yang menyediakan pencatatan keuangan pribadi dengan pendekatan local-first. Mizanaa dibangun menggunakan Flutter, Dart, SQLite, dan shared preferences, dengan Provider untuk state aplikasi, Firebase untuk autentikasi dan layanan cloud, serta sinkronisasi Firestore. Aplikasi mencakup kategori transaksi, analisis dan laporan keuangan, kalender, transaksi berulang, serta layanan notifikasi.",
+      "stack": ["Flutter", "Dart", "SQLite", "Firebase", "Provider", "Notifikasi"],
+      "imageUrl": "/assets/mizanaa.png",
+      "githubUrl": "https://github.com/IvandryPage/mizanaa"
     }
   ]
 }

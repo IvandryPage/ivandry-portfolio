@@ -1,9 +1,9 @@
 export interface Project {
-  id: number
+  id: string
   title: string
   subtitle: string
   concept: string
-  stack: string
+  stack: string[]
   imageUrl?: string
   liveUrl?: string
   githubUrl?: string

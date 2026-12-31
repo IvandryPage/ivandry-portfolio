@@ -11,6 +11,34 @@ This repository serves as my professional archive and digital portfolio. Enginee
 
 The core of this system is a **JSON-driven architecture**, where all project data is decoupled from the UI layer to allow for seamless updates, strict data integrity, and a scalable archival process.
 
+### // RUN
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Open `http://localhost:3000`.
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Run the production build:
+
+```bash
+npm start
+```
+
 ### // TECH STACK
 Built with a commitment to type-safety and minimalist design:
 

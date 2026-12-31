@@ -13,6 +13,15 @@
   },
   "projects": [
     {
+      "id": "verdict",
+      "title": "Verdict",
+      "subtitle": "Collaborative narrative courtroom game with evidence-driven logic",
+      "concept": "A GEMASTIK 2026 submission developed collaboratively by Team Ø. Built with Unity 6 and C#, Verdict is a data-driven courtroom experience with modular gameplay systems and ScriptableObject-based content. The current vertical slice implements witness testimony, cross-examination, evidence presentation, contradiction detection, penalties, and dynamic courtroom progression. Crime scene investigation and case-theory construction are represented as planned investigation scope.",
+      "stack": ["Unity 6", "C#", "URP", "ScriptableObjects", "Git", "Git LFS"],
+      "imageUrl": "/assets/verdict.png",
+      "githubUrl": "https://github.com/IvandryPage/verdict"
+    },
+    {
       "id": "chronicle-log",
       "title": "Chronicle Log",
       "subtitle": "Knowledge sanctuary with memory-keyed access logic",
@@ -67,6 +76,24 @@
       "stack": ["PHP", "BMKG API", "JSON Data Parsing", "Web Integration"],
       "imageUrl": "/assets/nadi-bumi.webp",
       "githubUrl": "https://github.com/IvandryPage/nadi-bumi"
+    },
+    {
+      "id": "senapath",
+      "title": "Senapath",
+      "subtitle": "Flutter cycling companion for route planning and ride tracking",
+      "concept": "A final project for Mobile Application Programming that brings cycling activity, route planning, and rider communities into one mobile platform. Senapath uses Flutter and Dart with Drift for local ride data, Supabase for cloud integration, and GPS-based tracking. It supports GPX route import and navigation, cycling history, team participation, activity sharing, and local K-Nearest Neighbors (KNN) duration estimation.",
+      "stack": ["Flutter", "Dart", "Supabase", "Drift", "GPS", "KNN"],
+      "imageUrl": "/assets/senapath.jpg",
+      "githubUrl": "https://github.com/IvandryPage/senapath-app"
+    },
+    {
+      "id": "mizanaa",
+      "title": "Mizanaa",
+      "subtitle": "Personal expense tracker for transactions, analysis, and planning",
+      "concept": "A final project for Mobile Programming Practicum that provides personal financial tracking with a structured local-first approach. Mizanaa uses Flutter, Dart, SQLite, and shared preferences, with Provider for app state, Firebase for authentication and cloud-related services, and Firestore synchronization. The app includes transaction categories, financial analysis and reports, a calendar, recurring transactions, and notification services.",
+      "stack": ["Flutter", "Dart", "SQLite", "Firebase", "Provider", "Notifications"],
+      "imageUrl": "/assets/mizanaa.png",
+      "githubUrl": "https://github.com/IvandryPage/mizanaa"
     }
   ]
 }
