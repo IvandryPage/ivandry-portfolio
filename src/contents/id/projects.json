@@ -15,16 +15,16 @@
     {
       "id": "lab-jif",
       "title": "Lab JIF",
-      "subtitle": "Ekstensi Visual Studio Code untuk lingkungan kerja Lab JIF",
-      "concept": "Lab JIF adalah ekstensi profesional untuk Visual Studio Code yang dipublikasikan di VS Code Marketplace. Saya mengembangkan ekstensi ini untuk Lab JIF, tetapi source code tunduk pada NDA dan tidak tersedia untuk publik. Proyek ini dicantumkan untuk mendokumentasikan karya yang dapat ditampilkan secara publik tanpa mengungkap detail implementasi yang dibatasi.",
-      "stack": ["Visual Studio Code", "Pengembangan Ekstensi"],
+      "subtitle": "Ekstensi Visual Studio Code untuk mendukung peninjauan praktikum lab",
+      "concept": "Lab JIF adalah ekstensi Visual Studio Code untuk pekerjaan praktikum laboratorium. Ekstensi ini membantu asisten laboratorium menilai apakah mahasiswa mengerjakan praktikum dengan effort yang cukup. Dibangun dengan TypeScript dan dipublikasikan melalui VS Code Marketplace. Source code tidak dipublikasikan karena berkaitan dengan kebutuhan privasi universitas.",
+      "stack": ["Visual Studio Code", "TypeScript", "Pengembangan Ekstensi"],
       "categories": ["Software Development"],
       "status": "Selesai",
       "details": {
-        "context": "Lab JIF membutuhkan ekstensi yang terintegrasi dengan lingkungan kerja VS Code.",
-        "contribution": "Saya mengembangkan ekstensi untuk lingkungan Lab JIF. Source code dan detail implementasi tetap rahasia sesuai ketentuan NDA.",
-        "implementation": ["Pengembangan ekstensi VS Code", "Tooling yang berorientasi pada workspace"],
-        "challenges": ["Detail implementasi tidak dapat dijelaskan secara publik karena source code tunduk pada NDA."]
+        "context": "Proyek ini mendukung asisten laboratorium dalam meninjau pekerjaan praktikum mahasiswa melalui Visual Studio Code.",
+        "contribution": "Saya mengembangkan ekstensi menggunakan TypeScript. Tujuannya membantu asisten menilai apakah mahasiswa mengerjakan praktikum dengan effort yang cukup.",
+        "implementation": ["TypeScript", "Pengembangan ekstensi VS Code", "Tooling yang berorientasi pada workspace"],
+        "challenges": ["Source code dan detail implementasi tidak dapat dibahas karena berkaitan dengan kebutuhan privasi universitas."]
       },
       "liveUrl": "https://marketplace.visualstudio.com/items?itemName=lab-jif.lab-jif"
     },
@@ -32,15 +32,15 @@
       "id": "verdict",
       "title": "Verdict",
       "subtitle": "Game pengadilan kolaboratif berbasis bukti dan argumen",
-      "concept": "Verdict merupakan proyek kolaboratif Team Ø yang dikirimkan untuk GEMASTIK 2026. Dibangun dengan Unity 6, game ini menghadirkan proses penyelidikan saksi dan bukti, identifikasi kontradiksi, serta penyampaian argumen di pengadilan. Vertical slice yang terdokumentasi mencakup kesaksian, pemeriksaan silang, presentasi bukti, penalti, deteksi kontradiksi, dan progres pengadilan. Eksplorasi TKP serta penyusunan teori kasus masih dicatat sebagai fitur yang direncanakan. Kontribusi individual saya dalam tim masih perlu dikonfirmasi.",
+      "concept": "Verdict merupakan proyek kolaboratif Team Ø yang dikirimkan untuk GEMASTIK 2026. Dibangun dengan Unity 6, game ini menghadirkan proses penyelidikan saksi dan bukti, identifikasi kontradiksi, serta penyampaian argumen di pengadilan. Saya berperan sebagai programmer yang menangani gameplay programming dan game design. Vertical slice yang terdokumentasi mencakup kesaksian, pemeriksaan silang, presentasi bukti, penalti, deteksi kontradiksi, dan progres pengadilan.",
       "stack": ["Unity 6", "C#", "URP", "ScriptableObjects", "Git", "Git LFS"],
       "categories": ["Game Development"],
       "status": "Pengumpulan Kompetisi",
       "details": {
         "context": "Verdict dikembangkan oleh Team Ø untuk kompetisi pengembangan game GEMASTIK 2026.",
-        "contribution": "Saya berkontribusi dalam tim beranggotakan tiga orang. Kepemilikan sistem dan tanggung jawab implementasi individual masih perlu dikonfirmasi.",
+        "contribution": "Saya berperan dalam tim beranggotakan tiga orang sebagai programmer yang menangani gameplay programming dan game design.",
         "features": ["Kesaksian saksi", "Pemeriksaan silang", "Presentasi bukti", "Deteksi kontradiksi", "Sistem penalti", "Progres pengadilan"],
-        "implementation": ["Sistem gameplay Unity 6", "Script C#", "Konten berbasis ScriptableObject", "Logika pengadilan berbasis data"],
+        "implementation": ["Sistem gameplay Unity 6", "Script C#", "Implementasi gameplay", "Keputusan game design", "Konten berbasis ScriptableObject", "Logika pengadilan berbasis data"],
         "challenges": ["Eksplorasi TKP dan penyusunan teori kasus masih merupakan fitur yang direncanakan, bukan implementasi yang telah selesai."]
       },
       "imageUrl": "/assets/verdict.png",

@@ -15,16 +15,16 @@
     {
       "id": "lab-jif",
       "title": "Lab JIF",
-      "subtitle": "Visual Studio Code extension for the Lab JIF workspace",
-      "concept": "Lab JIF is a professional Visual Studio Code extension published on the VS Code Marketplace. I developed the extension for Lab JIF, but the source code is covered by an NDA and is not publicly available. The project is included here to document the publicly visible work without disclosing restricted implementation details.",
-      "stack": ["Visual Studio Code", "Extension Development"],
+      "subtitle": "A Visual Studio Code extension built to support lab practicum review",
+      "concept": "Lab JIF is a Visual Studio Code extension for laboratory practicum work. It helps laboratory assistants evaluate whether students are completing practicum assignments with sufficient effort. The extension is built with TypeScript and published through the VS Code Marketplace. Its source code is subject to university privacy requirements and is not publicly available.",
+      "stack": ["Visual Studio Code", "TypeScript", "Extension Development"],
       "categories": ["Software Development"],
       "status": "Completed",
       "details": {
-        "context": "Lab JIF needed an extension integrated into its VS Code workspace.",
-        "contribution": "I developed the extension for the Lab JIF environment. Its source code and implementation details remain confidential under an NDA.",
-        "implementation": ["VS Code extension development", "Workspace-oriented tooling"],
-        "challenges": ["No implementation details are publicly described because the source is subject to an NDA."]
+        "context": "The project supports laboratory assistants reviewing student practicum work in a Visual Studio Code environment.",
+        "contribution": "I developed the extension using TypeScript. Its purpose is to help assistants assess whether students completed their practicum assignments with sufficient effort.",
+        "implementation": ["TypeScript", "VS Code extension development", "Workspace-oriented tooling"],
+        "challenges": ["Source code and implementation details cannot be disclosed because they involve university privacy requirements."]
       },
       "liveUrl": "https://marketplace.visualstudio.com/items?itemName=lab-jif.lab-jif"
     },
@@ -32,15 +32,15 @@
       "id": "verdict",
       "title": "Verdict",
       "subtitle": "Collaborative courtroom game built around evidence and argument",
-      "concept": "Verdict is a collaborative Team Ø project submitted to GEMASTIK 2026. It is a Unity 6 game where players investigate testimony and evidence, identify contradictions, and present logical arguments in court. The documented current vertical slice covers witness statements, cross-examination, evidence presentation, penalties, contradiction detection, and courtroom progression. Crime scene investigation and case-theory construction are planned investigation features. My individual contributions within the team require confirmation.",
+      "concept": "Verdict is a collaborative Team Ø project submitted to GEMASTIK 2026. It is a Unity 6 game where players investigate testimony and evidence, identify contradictions, and present logical arguments in court. I worked as a programmer with responsibility for gameplay programming and game design. The documented current vertical slice covers witness statements, cross-examination, evidence presentation, penalties, contradiction detection, and courtroom progression.",
       "stack": ["Unity 6", "C#", "URP", "ScriptableObjects", "Git", "Git LFS"],
       "categories": ["Game Development"],
       "status": "Competition Submission",
       "details": {
         "context": "Verdict was developed by Team Ø for the GEMASTIK 2026 game development competition.",
-        "contribution": "I contributed within a three-person team. Specific system ownership and individual implementation responsibilities require confirmation.",
+        "contribution": "I worked in the three-person Team Ø as a programmer, focusing on gameplay programming and game design.",
         "features": ["Witness testimony", "Cross-examination", "Evidence presentation", "Contradiction detection", "Penalty system", "Courtroom progression"],
-        "implementation": ["Unity 6 gameplay systems", "C# scripting", "ScriptableObject-based content", "Data-driven courtroom logic"],
+        "implementation": ["Unity 6 gameplay systems", "C# scripting", "Gameplay implementation", "Game design decisions", "ScriptableObject-based content", "Data-driven courtroom logic"],
         "challenges": ["Crime scene investigation and case-theory construction remain planned features rather than completed functionality."]
       },
       "imageUrl": "/assets/verdict.png",
