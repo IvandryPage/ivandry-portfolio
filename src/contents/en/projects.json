@@ -12,36 +12,62 @@
     }
   },
   "projects": [
-    {
+   {
       "id": "lab-jif",
       "title": "Lab JIF",
-      "subtitle": "A Visual Studio Code extension built to support lab practicum review",
-      "concept": "Lab JIF is a Visual Studio Code extension for laboratory practicum work. It helps laboratory assistants evaluate whether students are completing practicum assignments with sufficient effort. The extension is built with TypeScript and published through the VS Code Marketplace. Its source code is subject to university privacy requirements and is not publicly available.",
-      "stack": ["Visual Studio Code", "TypeScript", "Extension Development"],
+      "subtitle": "A VS Code extension for managing and documenting laboratory practicum sessions",
+      "concept": "Lab JIF is a VS Code extension designed for Informatics students at UPN Veteran Yogyakarta. It brings practicum activities into the development environment, allowing students to track their sessions, record their work, and submit end-of-session reflections. It also includes an @LabJIF assistant in Copilot Chat for guided support, along with one-click workspace archiving. Built with TypeScript and published on the VS Code Marketplace, the extension has reached over 500 installs.",
+      "stack": [
+        "Visual Studio Code",
+        "TypeScript",
+        "GitHub Copilot Chat",
+        "Extension Development"
+      ],
       "categories": ["Software Development"],
       "status": "Completed",
       "details": {
-        "context": "The project supports laboratory assistants reviewing student practicum work in a Visual Studio Code environment.",
-        "contribution": "I developed the extension using TypeScript. Its purpose is to help assistants assess whether students completed their practicum assignments with sufficient effort.",
-        "implementation": ["TypeScript", "VS Code extension development", "Workspace-oriented tooling"],
-        "challenges": ["Source code and implementation details cannot be disclosed because they involve university privacy requirements."]
+        "context": "Developed to support laboratory practicum activities for Informatics students at UPN Veteran Yogyakarta.",
+        "contribution": "I developed a VS Code extension that brings practicum tracking, guided assistance, reflection reporting, and workspace archiving into one environment.",
+        "implementation": [
+          "TypeScript",
+          "VS Code Extension API",
+          "Copilot Chat integration",
+          "Workspace management and ZIP archiving",
+          "Custom .ljf reflection reports"
+        ],
+        "challenges": [
+          "Designing a workflow that fits existing laboratory practicum activities.",
+          "Integrating guided assistance into the VS Code development environment.",
+          "Managing student workspaces and reflection reports while respecting university privacy requirements."
+        ]
       },
       "liveUrl": "https://marketplace.visualstudio.com/items?itemName=lab-jif.lab-jif"
     },
     {
       "id": "verdict",
       "title": "Verdict",
-      "subtitle": "Collaborative courtroom game built around evidence and argument",
-      "concept": "Verdict is a collaborative Team Ø project submitted to GEMASTIK 2026. It is a Unity 6 game where players investigate testimony and evidence, identify contradictions, and present logical arguments in court. I worked as a programmer with responsibility for gameplay programming and game design. The documented current vertical slice covers witness statements, cross-examination, evidence presentation, penalties, contradiction detection, and courtroom progression.",
+      "subtitle": "A courtroom game built around evidence, testimony, and branching narrative",
+      "concept": "Verdict is a Team Ø game submitted to GEMASTIK 2026. Players take the role of a prosecutor and work to defend the accused through testimony, cross-examination, evidence, and contradiction detection. The submitted build includes courtroom progression, penalties, argument logic, and a partly implemented case-theory system that still has usability issues.",
       "stack": ["Unity 6", "C#", "URP", "ScriptableObjects", "Git", "Git LFS"],
       "categories": ["Game Development"],
       "status": "Competition Submission",
       "details": {
         "context": "Verdict was developed by Team Ø for the GEMASTIK 2026 game development competition.",
-        "contribution": "I worked in the three-person Team Ø as a programmer, focusing on gameplay programming and game design.",
-        "features": ["Witness testimony", "Cross-examination", "Evidence presentation", "Contradiction detection", "Penalty system", "Courtroom progression"],
-        "implementation": ["Unity 6 gameplay systems", "C# scripting", "Gameplay implementation", "Game design decisions", "ScriptableObject-based content", "Data-driven courtroom logic"],
-        "challenges": ["Crime scene investigation and case-theory construction remain planned features rather than completed functionality."]
+        "contribution": "I worked in the three-person team as the programmer and game designer. I implemented gameplay systems, case setup logic, and branching narrative behavior.",
+        "implementation": [
+          "Unity 6 and C#",
+          "Witness testimony and cross-examination",
+          "Evidence presentation and contradiction detection",
+          "Penalty and courtroom progression systems",
+          "Choice-based narrative branching",
+          "ScriptableObjects and node-based tools for setting up cases, evidence, and story branches"
+        ],
+        "challenges": [
+          "Creating narrative that emerges from player decisions and interactions rather than a fixed sequence.",
+          "Building a flexible case setup system that can connect evidence with story branches.",
+          "The case-theory tool and some interface areas are awkward to use and still need a clearer visual and interaction design.",
+          "Crime scene investigation is not implemented in the current build."
+        ]
       },
       "imageUrl": "/assets/verdict.png",
       "githubUrl": "https://github.com/IvandryPage/verdict"
@@ -49,16 +75,26 @@
     {
       "id": "chronicle-log",
       "title": "Chronicle Log",
-      "subtitle": "Personal knowledge log with local data storage",
-      "concept": "Chronicle Log is a personal knowledge application for storing and retrieving information privately on a device. It uses .NET MAUI and C#, with SQLite for local persistence and application-level encryption for protected records. The repository emphasizes a memory-keyed access concept; available documentation should be consulted for the exact implementation status.",
-      "stack": [".NET MAUI", "C#", "SQLite", "Encryption"],
+      "subtitle": "A personal diary app with category-based journal entries",
+      "concept": "Chronicle Log is a personal diary app for storing notes and retrieving information directly from the device. Entries are grouped into categories, and users enter a category into a search-like screen to open the matching journal entries. Built with .NET MAUI, C#, and SQLite, it is intended for people who prefer keeping personal records locally. The current version does not encrypt stored data.",
+      "stack": [".NET MAUI", "C#", "SQLite", "Windows"],
       "categories": ["Mobile Development", "Software Development"],
       "status": "Completed",
       "details": {
-        "context": "Chronicle Log is a personal application for storing and retrieving private knowledge on a local device.",
-        "contribution": "I developed the application and its local data and access-oriented behavior.",
-        "features": ["Local knowledge storage", "SQLite persistence", "Protected record access"],
-        "implementation": [".NET MAUI application structure", "C# application logic", "SQLite-backed storage", "Application-level encryption"]
+        "context": "The app was created to keep personal journals and information on the user's device, for people who want more control over where their private records are stored.",
+        "contribution": "I built the application end to end, from local storage and journal searching to category-based access.",
+        "implementation": [
+          ".NET MAUI and C#",
+          "SQLite for local storage",
+          "Category-based note organization and retrieval",
+          "Keyword or key-based access flow",
+          "Windows platform"
+        ],
+        "challenges": [
+          "Building the application from scratch meant learning app architecture, .NET MAUI features, and the development workflow as part of the process.",
+          "The interface and user flow are unfinished in the current version.",
+          "Stored data is not protected with encryption."
+        ]
       },
       "imageUrl": "/assets/chronicle-log.webp",
       "liveUrl": "https://github.com/IvandryPage/chronicle-log/releases/tag/v1.2.0",
@@ -67,22 +103,58 @@
     {
       "id": "pixelated-journal",
       "title": "Pixelated",
-      "subtitle": "A learning archive for C++, SFML, and game systems",
-      "concept": "Pixelated is a personal C++ development archive that documents experiments in game programming and engine fundamentals. It includes SFML-based work, render-loop and system experiments, technical notes, and an Unreal Engine learning roadmap. This project records learning progress rather than presenting a single finished game.",
+      "subtitle": "C++, SFML, and game systems learning experiments",
+      "concept": "Pixelated is a learning archive containing C++ experiments and small games built to understand the fundamentals of game development. It includes SFML work, game loops, ECS architecture, system experiments, and technical notes gathered along the way. Unreal Engine is still a learning plan rather than an implemented part of the archive.",
       "stack": ["C++", "SFML", "ECS Architecture"],
       "categories": ["Game Development", "Software Development"],
       "status": "Experimental",
+      "details": {
+        "context": "The repository was created as an experimental space for learning C++, SFML, and the fundamentals of game architecture and systems.",
+        "contribution": "I built game loops, used SFML for game development and rendering, and experimented with ECS structure and different code systems.",
+        "implementation": [
+          "C++",
+          "SFML",
+          "Game loops",
+          "Entity Component System architecture",
+          "Code and system experiments",
+          "Technical notes"
+        ],
+        "challenges": [
+          "Understanding C++ and unfamiliar game development concepts at the same time.",
+          "Structuring a game loop and organizing different systems clearly.",
+          "Learning ECS patterns and applying them across separate experiments.",
+          "Unreal Engine remains a learning roadmap rather than an implemented part of the repository."
+        ]
+      },
       "imageUrl": "/assets/pixelated.webp",
       "githubUrl": "https://github.com/IvandryPage/pixelated"
     },
     {
       "id": "recrafted",
       "title": "Recrafted",
-      "subtitle": "Terminal narrative about academic pressure and personal doubt",
-      "concept": "Recrafted is a C++ terminal narrative project that explores academic pressure through player choices. Its branching dialogue presents dilemmas and consequences without a graphical interface. The project demonstrates narrative design and decision logic in a focused command-line format.",
-      "stack": ["C++", "Terminal-UI", "Branching Logic", "Narrative Design"],
+      "subtitle": "A branching terminal story about feeling in the wrong major",
+      "concept": "Recrafted is a terminal narrative game about questioning an academic path and feeling like you chose the wrong major. Created as a learning experiment, it presents a choice-based story in text, follows the consequences of each decision, and leads to one of several endings. Progress can be saved, while choice history is stored without a replay feature. Version 1.0.0 is available as a GitHub release.",
+      "stack": ["C++", "ANSI Terminal", "JSON", "ASCII Art", "Branching Logic"],
       "categories": ["Game Development", "Software Development"],
       "status": "Completed",
+      "details": {
+        "context": "Recrafted was created as an experiment in learning how to build a branching narrative in a terminal game.",
+        "contribution": "I developed the complete project, including the story flow, choice system, ending structure, save behavior, and terminal interface.",
+        "implementation": [
+          "C++",
+          "ANSI-based terminal interface",
+          "ASCII art",
+          "Branching narrative and choice logic",
+          "JSON save data",
+          "Multiple endings",
+          "Choice history storage without replay"
+        ],
+        "challenges": [
+          "Designing a branching system that was easy to write while keeping story consequences consistent.",
+          "Managing story flow and choice state as more narrative branches were added.",
+          "Saving player progress and choice history with JSON data."
+        ]
+      },
       "imageUrl": "/assets/recrafted.webp",
       "liveUrl": "https://github.com/IvandryPage/recrafted/releases/tag/v1.0.0",
       "githubUrl": "https://github.com/IvandryPage/recrafted"
@@ -90,16 +162,22 @@
     {
       "id": "raivfy",
       "title": "RAiVFY",
-      "subtitle": "Terminal playlist manager implementing core data structures",
-      "concept": "RAiVFY is an academic C++ final project for the Algorithm and Data Structures practicum, developed with Muhammad Rafid Habibi. The terminal application manages a playlist and uses fundamental algorithms and data organization for adding, deleting, searching, sorting, and traversing entries. It focuses on applying course concepts directly rather than relying on a GUI framework.",
+      "subtitle": "A terminal music playlist manager using linked lists",
+      "concept": "RAiVFY is a terminal-based music playlist manager built as an Algorithm and Data Structures practicum project with Muhammad Rafid Habibi. Inspired by core Spotify-style playlist behavior, the C++ program uses linked lists to store and modify songs, with search and sorting operations. Users manage the playlist entirely through a terminal interface.",
       "stack": ["C++", "DSA", "Memory Management"],
       "categories": ["Software Development"],
       "status": "Academic Project",
       "details": {
         "context": "RAiVFY was submitted for the Algorithm and Data Structures practicum.",
-        "contribution": "I worked collaboratively with Muhammad Rafid Habibi on the C++ implementation.",
-        "features": ["Playlist entry management", "Search and sorting operations", "Terminal-based interaction"],
-        "implementation": ["Procedural C++ implementation", "Data structures for playlist organization", "Terminal input and output"]
+        "contribution": "I developed the program with Muhammad Rafid Habibi as a practical application of data structures.",
+        "implementation": [
+          "C++",
+          "Linked lists for storing and managing songs",
+          "Stack and queue operations",
+          "Search and sorting algorithms",
+          "Terminal input and output"
+        ],
+        "challenges": []
       },
       "imageUrl": "/assets/raivfy.webp",
       "githubUrl": "https://github.com/IvandryPage/praktikum-algo-project"
@@ -107,16 +185,22 @@
     {
       "id": "terahub",
       "title": "TeraHub",
-      "subtitle": "Web programming final project for resource management",
-      "concept": "TeraHub is a PHP and MySQL web application developed for an academic final assessment, together with Muhammad Rafid Habibi. It implements create, read, update, and delete operations for digital resources, with session handling, server-side validation, and server-rendered interfaces.",
+      "subtitle": "PHP and MySQL marketplace for game items",
+      "concept": "TeraHub is a website for buying and selling game items, developed with Muhammad Rafid Habibi for a Web Programming final project. Built with PHP and MySQL, it provides item data management, user sessions, and server-side input checking.",
       "stack": ["PHP", "MySQL", "Relational DB"],
       "categories": ["Web Development", "Software Development"],
       "status": "Academic Project",
       "details": {
         "context": "TeraHub was developed as a Web Programming course final project.",
         "contribution": "I collaborated with Muhammad Rafid Habibi on the PHP and MySQL implementation.",
-        "features": ["Create and manage records", "Read and update resource data", "Delete operations", "Session handling"],
-        "implementation": ["PHP server-side logic", "MySQL relational storage", "CRUD operations", "Server-rendered interfaces"]
+        "implementation": [
+          "PHP server-side logic",
+          "MySQL item data storage",
+          "Create, read, update, and delete operations",
+          "User session handling",
+          "Server-side input validation"
+        ],
+        "challenges": []
       },
       "imageUrl": "/assets/terahub.webp",
       "githubUrl": "https://github.com/IvandryPage/praktikum-web-project"
@@ -124,27 +208,56 @@
     {
       "id": "nadi-bumi",
       "title": "Nadi Bumi",
-      "subtitle": "PHP-based environmental and resource data management",
-      "concept": "Nadi Bumi is a PHP web project for managing environmental or resource-related records. It uses a MySQL or MariaDB database and server-rendered HTML, with CRUD operations, session handling, input validation, and dynamic content. The repository documents a local XAMPP setup; the earlier description of BMKG API integration is not supported by the available repository documentation.",
+      "subtitle": "PHP earthquake monitoring and education website",
+      "concept": "Nadi Bumi is a PHP website for presenting earthquake monitoring information and disaster education. It uses MySQL or MariaDB and runs locally through XAMPP.",
       "stack": ["PHP", "MySQL / MariaDB", "HTML", "CRUD"],
       "categories": ["Web Development", "Software Development"],
       "status": "Completed",
+      "details": {
+        "context": "Nadi Bumi was created as a website for earthquake information and public disaster education.",
+        "contribution": "I developed the website and its data management areas.",
+        "implementation": [
+          "PHP",
+          "MySQL or MariaDB",
+          "Server-side input validation",
+          "Server-rendered pages",
+          "Local XAMPP environment"
+        ],
+        "challenges": []
+      },
       "imageUrl": "/assets/nadi-bumi.webp",
       "githubUrl": "https://github.com/IvandryPage/nadi-bumi"
     },
     {
       "id": "senapath",
       "title": "Senapath",
-      "subtitle": "Flutter cycling app for route guidance and ride history",
-      "concept": "Senapath is a Flutter mobile project for cycling activity. It uses GPS and local GPX route data, Drift for local ride history, and Supabase for account and cloud features. Repository documentation confirms route import and navigation, ride recording, team membership, activity sharing, local KNN route-duration estimation, and profile synchronization.",
-      "stack": ["Flutter", "Dart", "Supabase", "Drift", "GPS", "KNN"],
+      "subtitle": "A Flutter cycling app for route following and ride tracking",
+      "concept": "Senapath is a Flutter cycling app that records distance, speed, routes, and ride activity without relying on expensive fitness hardware. Users can follow GPX routes, record rides with GPS, review local history, join teams, and share activity. Ride data is stored with Drift and SQLite, accounts use Supabase, and route duration is estimated from previous rides with KNN. The app also includes a Gemini chatbot for sports questions and weather information for wind direction and speed. It currently exists only as a phone app build and is not published on an app marketplace.",
+      "stack": ["Flutter", "Dart", "Bloc", "Supabase", "Drift", "SQLite", "GPS", "KNN", "Gemini API"],
       "categories": ["Mobile Development", "Software Development"],
       "status": "Completed",
       "details": {
         "context": "Senapath was developed as a mobile application programming project for cycling activity planning and ride tracking.",
-        "contribution": "I developed the Flutter application and implemented features documented in the repository.",
-        "features": ["GPX route import and navigation", "GPS ride recording", "Local ride history", "Team membership", "Activity sharing", "Local route-duration estimation"],
-        "implementation": ["Flutter and Dart", "Drift for local ride data", "Supabase for account and cloud features", "KNN-based local route-duration estimation"]
+        "contribution": "I developed the Flutter app and connected its ride, team, storage, estimation, and online features, with AI-assisted development support.",
+        "implementation": [
+          "Flutter, Dart, and Bloc for state management",
+          "Drift and SQLite for local ride storage",
+          "Supabase for accounts and profile synchronization",
+          "GPS ride recording",
+          "GPX route import and navigation",
+          "Ride history and trip data",
+          "KNN route-duration estimation from previous rides",
+          "Weather API data for wind direction and speed",
+          "Gemini API for a sports-focused chatbot",
+          "Frankfurter API for a team or currency feature",
+          "Experimental blockchain integration for ride or session verification"
+        ],
+        "challenges": [
+          "Keeping ride tracking and route estimates accurate across offline and connected use.",
+          "Connecting GPS, GPX, local storage, Supabase accounts, teams, and estimation into a consistent app flow.",
+          "Meeting the tight project requirements without expensive cycling hardware for testing.",
+          "Keeping blockchain verification experimental rather than presenting it as a stable core feature."
+        ]
       },
       "imageUrl": "/assets/senapath.webp",
       "githubUrl": "https://github.com/IvandryPage/senapath-app"
@@ -152,16 +265,24 @@
     {
       "id": "mizanaa",
       "title": "Mizanaa",
-      "subtitle": "Flutter expense tracker with local and cloud-connected features",
-      "concept": "Mizanaa is an academic Flutter project for personal expense management. Its repository contains transaction and analysis screens, a calendar, local SQLite and preferences storage, Provider state management, recurring-transaction services, notifications, and Firebase or Firestore configuration. The README does not provide a complete feature-status summary, so individual capabilities are presented as implemented areas rather than verified end-user outcomes.",
+      "subtitle": "Flutter app for tracking personal expenses",
+      "concept": "Mizanaa is a personal finance app for recording expenses and reviewing financial summaries. Built with Flutter as an academic project, it includes transaction screens, a calendar, recurring transactions, and notifications. Data can be stored locally, while Firebase and Firestore are configured for online features. The README does not fully document the status of every feature.",
       "stack": ["Flutter", "Dart", "SQLite", "Firebase", "Provider", "Notifications"],
       "categories": ["Mobile Development", "Software Development"],
       "status": "Academic Project",
       "details": {
         "context": "Mizanaa was developed as an academic Flutter project for personal expense tracking.",
-        "contribution": "I developed the application areas present in the repository.",
-        "features": ["Transaction management", "Financial analysis screens", "Calendar", "Recurring transaction services", "Notifications"],
-        "implementation": ["Flutter and Dart", "SQLite and shared preferences", "Provider state management", "Firebase and Firestore configuration"]
+        "contribution": "I developed the personal finance areas available in the repository.",
+        "implementation": [
+          "Flutter and Dart",
+          "SQLite and shared preferences for local data",
+          "Provider for application state",
+          "Firebase and Firestore configuration for online features",
+          "Transaction and financial summary screens",
+          "Calendar and recurring transactions",
+          "Notifications"
+        ],
+        "challenges": []
       },
       "imageUrl": "/assets/mizanaa.png",
       "githubUrl": "https://github.com/IvandryPage/mizanaa"
