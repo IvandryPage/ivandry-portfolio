@@ -19,7 +19,7 @@
     },
     "principles": {
       "label": "Operational Drive",
-      "items": ["Gameplay Programming", "Object-Oriented Programming", "Data Structures and Algorithms", "Mobile Application Development", "Database Design", "REST API Integration", "Web Development", "Problem Solving", "Collaborative Development"]
+      "items": ["Gameplay Programming", "Object-Oriented Programming", "Data Structures and Algorithms", "Mobile Application Development", "Database Design", "Software Requirements Engineering", "Network Design and Management", "REST API Integration", "Web Development", "Problem Solving", "Collaborative Development"]
     }
   },
   "experiences": [
@@ -27,7 +27,7 @@
       "period": "2025 — Present",
       "position": "Laboratory Assistant",
       "institution": "UPN 'Veteran' Yogyakarta",
-      "description": "Assist students in Programming Fundamentals, Algorithms and Data Structures, and Web Programming through explanations, exercises, and practical debugging support."
+      "description": "Assist students in Programming Fundamentals, Algorithms and Data Structures, Web Programming, Software Requirements Engineering, and Network Design and Management through explanations, exercises, and practical troubleshooting."
     },
     {
       "period": "2026 — 2027",
@@ -48,16 +48,10 @@
       "description": "Coordinate educational forums for laboratory assistants and prepare technical briefs that make Information Systems topics easier to understand."
     },
     {
-      "period": "2024 — Present",
-      "position": "Independent Logistics Partner",
-      "institution": "ShopeeFood",
-      "description": "Handle time-sensitive delivery assignments while managing routes, order updates, and customer coordination."
-    },
-    {
       "period": "2023 — 2024",
       "position": "Retail Operations",
       "institution": "Indomaret Group",
-      "description": "Supported daily retail operations, customer service, and inventory checks in a high-volume work environment."
+      "description": "Built accuracy and reliability through daily customer service, inventory checks, and operational responsibilities in a fast-paced work environment."
     }
   ]
 }

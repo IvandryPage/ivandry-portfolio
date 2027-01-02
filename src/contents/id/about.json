@@ -19,7 +19,7 @@
     },
     "principles": {
       "label": "Bidang yang Saya Tekuni",
-      "items": ["Gameplay programming", "Pemrograman berorientasi objek", "Struktur data dan algoritma", "Aplikasi mobile", "Perancangan database", "Integrasi REST API", "Pengembangan web", "Pemecahan masalah", "Kerja tim"]
+      "items": ["Gameplay programming", "Pemrograman berorientasi objek", "Struktur data dan algoritma", "Aplikasi mobile", "Perancangan database", "Rekayasa kebutuhan perangkat lunak", "Desain dan manajemen jaringan", "Integrasi REST API", "Pengembangan web", "Pemecahan masalah", "Kerja tim"]
     }
   },
   "experiences": [
@@ -27,7 +27,7 @@
       "period": "2025 — Sekarang",
       "position": "Asisten Laboratorium",
       "institution": "UPN 'Veteran' Yogyakarta",
-      "description": "Mendampingi mahasiswa belajar dasar pemrograman, algoritma dan struktur data, serta pemrograman web. Saya menjelaskan materi, membantu latihan, dan membantu mencari penyebab error pada kode."
+      "description": "Mendampingi mahasiswa belajar dasar pemrograman, algoritma dan struktur data, pemrograman web, rekayasa kebutuhan perangkat lunak, serta desain dan manajemen jaringan melalui penjelasan materi, latihan, dan bantuan troubleshooting."
     },
     {
       "period": "2026 — 2027",
@@ -48,16 +48,10 @@
       "description": "Mengatur forum belajar untuk asisten laboratorium dan menyiapkan ringkasan materi Sistem Informasi agar mudah dipahami."
     },
     {
-      "period": "2024 — Sekarang",
-      "position": "Pengemudi ShopeeFood",
-      "institution": "ShopeeFood",
-      "description": "Menerima dan mengantarkan pesanan, memilih rute, memberi kabar tentang pesanan, dan berkomunikasi dengan pelanggan."
-    },
-    {
       "period": "2023 — 2024",
       "position": "Staf Operasional Toko",
       "institution": "Indomaret Group",
-      "description": "Membantu kegiatan toko sehari-hari, melayani pelanggan, dan mengecek persediaan barang."
+      "description": "Mengembangkan ketelitian dan tanggung jawab melalui pelayanan pelanggan, pengecekan persediaan, serta rutinitas operasional di lingkungan kerja yang cepat."
     }
   ]
 }
