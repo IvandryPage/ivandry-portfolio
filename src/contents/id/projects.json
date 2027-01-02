@@ -13,37 +13,6 @@
   },
   "projects": [
     {
-      "id": "lab-jif",
-      "title": "Lab JIF",
-      "subtitle": "Ekstensi VS Code untuk membantu aktivitas dan dokumentasi praktikum laboratorium",
-      "concept": "Lab JIF adalah ekstensi VS Code yang dibuat untuk mendukung kegiatan praktikum mahasiswa Informatika di UPN Veteran Yogyakarta. Melalui ekstensi ini, mahasiswa bisa mencatat sesi praktikum, memantau aktivitas pengerjaan, dan mengisi refleksi di akhir sesi. Ada juga asisten @LabJIF di Copilot Chat yang bisa membantu mahasiswa selama praktikum, serta fitur untuk mengarsipkan seluruh workspace menjadi file ZIP hanya dengan sekali klik. Dibangun menggunakan TypeScript dan tersedia di VS Code Marketplace, Lab JIF telah mencatat lebih dari 500 instalasi.",
-      "stack": [
-        "Visual Studio Code",
-        "TypeScript",
-        "GitHub Copilot Chat",
-        "Extension Development"
-      ],
-      "categories": ["Software Development"],
-      "status": "Completed",
-      "details": {
-        "context": "Dibuat untuk mendukung kegiatan praktikum mahasiswa Informatika di UPN Veteran Yogyakarta, khususnya dalam mencatat aktivitas dan mendokumentasikan proses pengerjaan.",
-        "contribution": "Saya mengembangkan ekstensi VS Code yang menggabungkan pencatatan sesi praktikum, asisten berbasis Copilot Chat, laporan refleksi, dan pengarsipan workspace dalam satu lingkungan kerja.",
-        "implementation": [
-          "TypeScript",
-          "VS Code Extension API",
-          "Integrasi Copilot Chat",
-          "Manajemen workspace dan pengarsipan ZIP",
-          "Laporan refleksi dengan format .ljf"
-        ],
-        "challenges": [
-          "Merancang alur penggunaan yang sesuai dengan kegiatan praktikum laboratorium.",
-          "Mengintegrasikan asisten berbasis AI ke dalam lingkungan pengembangan VS Code.",
-          "Mengelola workspace dan laporan mahasiswa dengan tetap memperhatikan ketentuan privasi universitas."
-        ]
-      },
-      "liveUrl": "https://marketplace.visualstudio.com/items?itemName=lab-jif.lab-jif"
-    },
-    {
       "id": "verdict",
       "title": "Verdict",
       "subtitle": "Game pengadilan berbasis bukti, pemeriksaan saksi, dan narasi bercabang",
@@ -71,63 +40,6 @@
       },
       "imageUrl": "/assets/verdict.png",
       "githubUrl": "https://github.com/IvandryPage/verdict"
-    },
-    {
-      "id": "chronicle-log",
-      "title": "Chronicle Log",
-      "subtitle": "Aplikasi diary pribadi dengan catatan yang dikelompokkan berdasarkan kategori",
-      "concept": "Chronicle Log adalah aplikasi diary pribadi untuk menyimpan catatan dan mengambil kembali informasinya langsung dari perangkat. Catatan dikelompokkan berdasarkan kategori, lalu pengguna bisa memasukkan kategori yang dicari melalui layar mirip pencarian untuk membuka jurnal yang sesuai. Aplikasi ini dibuat dengan .NET MAUI, C#, dan SQLite untuk orang yang lebih suka menyimpan catatan pribadi secara lokal. Pada versi ini, data belum dienkripsi.",
-      "stack": [".NET MAUI", "C#", "SQLite", "Windows"],
-      "categories": ["Mobile Development", "Software Development"],
-      "status": "Selesai",
-      "details": {
-        "context": "Aplikasi ini dibuat untuk menyimpan jurnal dan informasi pribadi di perangkat, khususnya bagi orang yang menginginkan kontrol lebih atas privasi data mereka.",
-        "contribution": "Saya mengembangkan aplikasi secara end-to-end, mulai dari penyimpanan dan pencarian catatan sampai alur pengaksesan berdasarkan kategori.",
-        "implementation": [
-          ".NET MAUI dan C#",
-          "SQLite untuk penyimpanan lokal",
-          "Pengelompokan dan pencarian catatan berdasarkan kategori",
-          "Alur pengaksesan berbasis kata kunci atau kunci akses",
-          "Target platform Windows"
-        ],
-        "challenges": [
-          "Membuat aplikasi dari nol berarti mempelajari banyak hal sekaligus, termasuk arsitektur aplikasi, fitur .NET MAUI, dan proses pengembangan.",
-          "Merancang tampilan dan alur penggunaan masih menjadi keterbatasan dalam versi ini.",
-          "Data yang tersimpan belum dilindungi dengan enkripsi."
-        ]
-      },
-      "imageUrl": "/assets/chronicle-log.webp",
-      "liveUrl": "https://github.com/IvandryPage/chronicle-log/releases/tag/v1.2.0",
-      "githubUrl": "https://github.com/IvandryPage/chronicle-log"
-    },
-    {
-      "id": "pixelated-journal",
-      "title": "Pixelated",
-      "subtitle": "Eksperimen C++, SFML, dan pengembangan sistem game",
-      "concept": "Pixelated adalah arsip proses belajar yang berisi eksperimen C++ dan beberapa game untuk memahami dasar pengembangan game. Kumpulan ini mencakup penggunaan SFML, game loop, ECS, sistem dan teknik pemrograman game, serta catatan teknis yang dikumpulkan selama proses tersebut. Unreal Engine masih dalam tahap rencana belajar, belum menjadi bagian eksperimen yang sudah berjalan.",
-      "stack": ["C++", "SFML", "Arsitektur ECS"],
-      "categories": ["Game Development", "Software Development"],
-      "status": "Eksperimental",
-      "details": {
-        "context": "Proyek ini dibuat sebagai ruang eksperimen untuk mempelajari C++, SFML, dan konsep dasar arsitektur serta sistem game.",
-        "contribution": "Saya mencoba membangun game loop, menggunakan SFML untuk pengembangan dan rendering, serta bereksperimen dengan struktur ECS dan sistem kode.",
-        "implementation": [
-          "C++",
-          "SFML",
-          "Game loop",
-          "Arsitektur Entity Component System",
-          "Eksperimen sistem dan kode",
-          "Catatan teknis"
-        ],
-        "challenges": [
-          "Memahami C++ dan banyak konsep game yang baru sekaligus masih menantang.",
-          "Merancang game loop dan memecah sistem agar fungsi-fungsi berbeda tetap teratur.",
-          "Mempelajari pola ECS dan mencoba menerapkannya dalam eksperimen yang berbeda.",
-          "Unreal Engine masih berupa rencana belajar, bukan implementasi yang sudah tersedia."
-        ]
-      },
-      "imageUrl": "/assets/pixelated.webp",
-      "githubUrl": "https://github.com/IvandryPage/pixelated"
     },
     {
       "id": "recrafted",
@@ -160,73 +72,64 @@
       "githubUrl": "https://github.com/IvandryPage/recrafted"
     },
     {
-      "id": "raivfy",
-      "title": "RAiVFY",
-      "subtitle": "Pengelola playlist musik terminal dengan linked list",
-      "concept": "RAiVFY adalah aplikasi terminal untuk mengelola playlist musik yang dibuat sebagai tugas akhir praktikum Algoritma dan Struktur Data bersama Muhammad Rafid Habibi. Terinspirasi dari alur dasar Spotify, program C++ ini menggunakan linked list untuk menyimpan dan mengubah daftar lagu, lalu menyediakan pencarian serta pengurutan. Pengguna berinteraksi sepenuhnya lewat terminal.",
-      "stack": ["C++", "Linked List", "Stack & Queue", "Sorting/Searching"],
-      "categories": ["Software Development"],
-      "status": "Proyek Akademik",
+      "id": "pixelated-journal",
+      "title": "Pixelated",
+      "subtitle": "Eksperimen C++, SFML, dan pengembangan sistem game",
+      "concept": "Pixelated adalah arsip proses belajar yang berisi eksperimen C++ dan beberapa game untuk memahami dasar pengembangan game. Kumpulan ini mencakup penggunaan SFML, game loop, ECS, sistem dan teknik pemrograman game, serta catatan teknis yang dikumpulkan selama proses tersebut. Unreal Engine masih dalam tahap rencana belajar, belum menjadi bagian eksperimen yang sudah berjalan.",
+      "stack": ["C++", "SFML", "Arsitektur ECS"],
+      "categories": ["Game Development", "Software Development"],
+      "status": "Eksperimental",
       "details": {
-        "context": "Proyek akhir praktikum Algoritma dan Struktur Data.",
-        "contribution": "Saya mengerjakan program ini bersama Muhammad Rafid Habibi sebagai latihan penerapan struktur data.",
+        "context": "Proyek ini dibuat sebagai ruang eksperimen untuk mempelajari C++, SFML, dan konsep dasar arsitektur serta sistem game.",
+        "contribution": "Saya mencoba membangun game loop, menggunakan SFML untuk pengembangan dan rendering, serta bereksperimen dengan struktur ECS dan sistem kode.",
         "implementation": [
           "C++",
-          "Linked list untuk menyimpan dan mengelola lagu",
-          "Stack dan queue",
-          "Operasi pencarian dan pengurutan",
-          "Input dan output terminal"
+          "SFML",
+          "Game loop",
+          "Arsitektur Entity Component System",
+          "Eksperimen sistem dan kode",
+          "Catatan teknis"
         ],
-        "challenges": []
+        "challenges": [
+          "Memahami C++ dan banyak konsep game yang baru sekaligus masih menantang.",
+          "Merancang game loop dan memecah sistem agar fungsi-fungsi berbeda tetap teratur.",
+          "Mempelajari pola ECS dan mencoba menerapkannya dalam eksperimen yang berbeda.",
+          "Unreal Engine masih berupa rencana belajar, bukan implementasi yang sudah tersedia."
+        ]
       },
-      "imageUrl": "/assets/raivfy.webp",
-      "githubUrl": "https://github.com/IvandryPage/praktikum-algo-project"
+      "imageUrl": "/assets/pixelated.webp",
+      "githubUrl": "https://github.com/IvandryPage/pixelated"
     },
     {
-      "id": "terahub",
-      "title": "TeraHub",
-      "subtitle": "Marketplace barang game berbasis PHP dan MySQL",
-      "concept": "TeraHub adalah website tempat jual beli item game yang dibuat bersama Muhammad Rafid Habibi untuk tugas akhir Pemrograman Web. Dibangun dengan PHP dan MySQL, website menyediakan pengelolaan data item, sesi pengguna, serta pemeriksaan data di server.",
-      "stack": ["PHP", "MySQL", "Web Architecture"],
-      "categories": ["Web Development", "Software Development"],
-      "status": "Proyek Akademik",
+      "id": "lab-jif",
+      "title": "Lab JIF",
+      "subtitle": "Ekstensi VS Code untuk membantu aktivitas dan dokumentasi praktikum laboratorium",
+      "concept": "Lab JIF adalah ekstensi VS Code yang dibuat untuk mendukung kegiatan praktikum mahasiswa Informatika di UPN Veteran Yogyakarta. Melalui ekstensi ini, mahasiswa bisa mencatat sesi praktikum, memantau aktivitas pengerjaan, dan mengisi refleksi di akhir sesi. Ada juga asisten @LabJIF di Copilot Chat yang bisa membantu mahasiswa selama praktikum, serta fitur untuk mengarsipkan seluruh workspace menjadi file ZIP hanya dengan sekali klik. Dibangun menggunakan TypeScript dan tersedia di VS Code Marketplace, Lab JIF telah mencatat lebih dari 500 instalasi.",
+      "stack": [
+        "Visual Studio Code",
+        "TypeScript",
+        "GitHub Copilot Chat",
+        "Extension Development"
+      ],
+      "categories": ["Software Development"],
+      "status": "Completed",
       "details": {
-        "context": "Website ini dibuat untuk tugas akhir mata kuliah Pemrograman Web.",
-        "contribution": "Saya mengerjakannya bersama Muhammad Rafid Habibi.",
+        "context": "Dibuat untuk mendukung kegiatan praktikum mahasiswa Informatika di UPN Veteran Yogyakarta, khususnya dalam mencatat aktivitas dan mendokumentasikan proses pengerjaan.",
+        "contribution": "Saya mengembangkan ekstensi VS Code yang menggabungkan pencatatan sesi praktikum, asisten berbasis Copilot Chat, laporan refleksi, dan pengarsipan workspace dalam satu lingkungan kerja.",
         "implementation": [
-          "PHP untuk proses di server",
-          "MySQL untuk menyimpan data item",
-          "Operasi tambah, lihat, ubah, dan hapus",
-          "Pengelolaan sesi pengguna",
-          "Pemeriksaan data di server"
+          "TypeScript",
+          "VS Code Extension API",
+          "Integrasi Copilot Chat",
+          "Manajemen workspace dan pengarsipan ZIP",
+          "Laporan refleksi dengan format .ljf"
         ],
-        "challenges": []
+        "challenges": [
+          "Merancang alur penggunaan yang sesuai dengan kegiatan praktikum laboratorium.",
+          "Mengintegrasikan asisten berbasis AI ke dalam lingkungan pengembangan VS Code.",
+          "Mengelola workspace dan laporan mahasiswa dengan tetap memperhatikan ketentuan privasi universitas."
+        ]
       },
-      "imageUrl": "/assets/terahub.webp",
-      "githubUrl": "https://github.com/IvandryPage/praktikum-web-project"
-    },
-    {
-      "id": "nadi-bumi",
-      "title": "Nadi Bumi",
-      "subtitle": "Website pemantauan dan edukasi gempa bumi",
-      "concept": "Nadi Bumi adalah website PHP yang dibuat untuk menyajikan informasi pemantauan gempa dan edukasi mitigasi bencana. Website menggunakan MySQL atau MariaDB dan dijalankan secara lokal dengan XAMPP.",
-      "stack": ["PHP", "MySQL/MariaDB", "XAMPP"],
-      "categories": ["Web Development", "Software Development"],
-      "status": "Selesai",
-      "details": {
-        "context": "Nadi Bumi dibuat sebagai website untuk mendukung pemantauan informasi gempa dan penyampaian materi edukasi bencana.",
-        "contribution": "Saya mengembangkan bagian website dan pengelolaan datanya.",
-        "implementation": [
-          "PHP",
-          "MySQL atau MariaDB",
-          "Pemeriksaan input",
-          "Server-side page rendering",
-          "Lingkungan lokal XAMPP"
-        ],
-        "challenges": []
-      },
-      "imageUrl": "/assets/nadi-bumi.webp",
-      "githubUrl": "https://github.com/IvandryPage/nadi-bumi"
+      "liveUrl": "https://marketplace.visualstudio.com/items?itemName=lab-jif.lab-jif"
     },
     {
       "id": "senapath",
@@ -286,6 +189,142 @@
       },
       "imageUrl": "/assets/mizanaa.png",
       "githubUrl": "https://github.com/IvandryPage/mizanaa"
+    },
+    {
+      "id": "chronicle-log",
+      "title": "Chronicle Log",
+      "subtitle": "Aplikasi diary pribadi dengan catatan yang dikelompokkan berdasarkan kategori",
+      "concept": "Chronicle Log adalah aplikasi diary pribadi untuk menyimpan catatan dan mengambil kembali informasinya langsung dari perangkat. Catatan dikelompokkan berdasarkan kategori, lalu pengguna bisa memasukkan kategori yang dicari melalui layar mirip pencarian untuk membuka jurnal yang sesuai. Aplikasi ini dibuat dengan .NET MAUI, C#, dan SQLite untuk orang yang lebih suka menyimpan catatan pribadi secara lokal. Pada versi ini, data belum dienkripsi.",
+      "stack": [".NET MAUI", "C#", "SQLite", "Windows"],
+      "categories": ["Mobile Development", "Software Development"],
+      "status": "Selesai",
+      "details": {
+        "context": "Aplikasi ini dibuat untuk menyimpan jurnal dan informasi pribadi di perangkat, khususnya bagi orang yang menginginkan kontrol lebih atas privasi data mereka.",
+        "contribution": "Saya mengembangkan aplikasi secara end-to-end, mulai dari penyimpanan dan pencarian catatan sampai alur pengaksesan berdasarkan kategori.",
+        "implementation": [
+          ".NET MAUI dan C#",
+          "SQLite untuk penyimpanan lokal",
+          "Pengelompokan dan pencarian catatan berdasarkan kategori",
+          "Alur pengaksesan berbasis kata kunci atau kunci akses",
+          "Target platform Windows"
+        ],
+        "challenges": [
+          "Membuat aplikasi dari nol berarti mempelajari banyak hal sekaligus, termasuk arsitektur aplikasi, fitur .NET MAUI, dan proses pengembangan.",
+          "Merancang tampilan dan alur penggunaan masih menjadi keterbatasan dalam versi ini.",
+          "Data yang tersimpan belum dilindungi dengan enkripsi."
+        ]
+      },
+      "imageUrl": "/assets/chronicle-log.webp",
+      "liveUrl": "https://github.com/IvandryPage/chronicle-log/releases/tag/v1.2.0",
+      "githubUrl": "https://github.com/IvandryPage/chronicle-log"
+    },
+    {
+      "id": "roboticschool",
+      "title": "Roboticschool",
+      "subtitle": "Platform manajemen sekolah robotik berbasis web",
+      "concept": "Roboticschool adalah platform web untuk mengelola proses belajar di sekolah robotik secara terintegrasi. Sistem ini mencakup pendaftaran siswa, akun dengan beberapa peran, pengelolaan program dan kelas, jadwal live session, modul pembelajaran, penugasan, pemantauan progres, sertifikat, aset robotik, pembayaran, dan laporan manajemen.",
+      "stack": [
+        "Laravel",
+        "PHP",
+        "Blade",
+        "Tailwind CSS",
+        "Livewire",
+        "MySQL",
+        "Playwright",
+        "Scrum"
+      ],
+      "categories": [
+        "Web Development",
+        "Software Development"
+      ],
+      "status": "Proyek Akademik",
+      "details": {
+        "context": "Dibuat sebagai proyek akhir mata kuliah Rancang Bangun Perangkat Lunak dengan pendekatan Scrum.",
+        "contribution": "Saya menjadi project manager sekaligus co-system analyst dalam tim sekitar 40 mahasiswa. Saya mengoordinasikan tim backend dan frontend, menyelaraskan kebutuhan sistem, dan membantu menyusun serta memantau pekerjaan pengembangan.",
+        "implementation": [
+          "Laravel dan PHP untuk backend",
+          "Blade dan Tailwind CSS untuk antarmuka",
+          "MySQL untuk penyimpanan data",
+          "Livewire untuk komponen interaktif",
+          "Playwright untuk pengujian end-to-end",
+          "Dokumentasi kebutuhan dan pembagian kerja berbasis Scrum"
+        ],
+        "challenges": [
+          "Mengkoordinasikan sekitar 40 orang lintas tim backend dan frontend.",
+          "Memecah kebutuhan sistem yang luas menjadi modul dan sprint yang dapat dikerjakan.",
+          "Menjaga integrasi antar modul pendaftaran, pembelajaran, penilaian, sertifikat, dan administrasi."
+        ]
+      },
+      "githubUrl": "https://github.com/IvandryPage/roboticschool"
+    },
+    {
+      "id": "terahub",
+      "title": "TeraHub",
+      "subtitle": "Marketplace barang game berbasis PHP dan MySQL",
+      "concept": "TeraHub adalah website tempat jual beli item game yang dibuat bersama Muhammad Rafid Habibi untuk tugas akhir Pemrograman Web. Dibangun dengan PHP dan MySQL, website menyediakan pengelolaan data item, sesi pengguna, serta pemeriksaan data di server.",
+      "stack": ["PHP", "MySQL", "Web Architecture"],
+      "categories": ["Web Development", "Software Development"],
+      "status": "Proyek Akademik",
+      "details": {
+        "context": "Website ini dibuat untuk tugas akhir mata kuliah Pemrograman Web.",
+        "contribution": "Saya mengerjakannya bersama Muhammad Rafid Habibi.",
+        "implementation": [
+          "PHP untuk proses di server",
+          "MySQL untuk menyimpan data item",
+          "Operasi tambah, lihat, ubah, dan hapus",
+          "Pengelolaan sesi pengguna",
+          "Pemeriksaan data di server"
+        ],
+        "challenges": []
+      },
+      "imageUrl": "/assets/terahub.webp",
+      "githubUrl": "https://github.com/IvandryPage/praktikum-web-project"
+    },
+    {
+      "id": "nadi-bumi",
+      "title": "Nadi Bumi",
+      "subtitle": "Website pemantauan dan edukasi gempa bumi",
+      "concept": "Nadi Bumi adalah website PHP yang dibuat untuk menyajikan informasi pemantauan gempa dan edukasi mitigasi bencana. Website menggunakan MySQL atau MariaDB dan dijalankan secara lokal dengan XAMPP.",
+      "stack": ["PHP", "MySQL/MariaDB", "XAMPP"],
+      "categories": ["Web Development", "Software Development"],
+      "status": "Selesai",
+      "details": {
+        "context": "Nadi Bumi dibuat sebagai website untuk mendukung pemantauan informasi gempa dan penyampaian materi edukasi bencana.",
+        "contribution": "Saya mengembangkan bagian website dan pengelolaan datanya.",
+        "implementation": [
+          "PHP",
+          "MySQL atau MariaDB",
+          "Pemeriksaan input",
+          "Server-side page rendering",
+          "Lingkungan lokal XAMPP"
+        ],
+        "challenges": []
+      },
+      "imageUrl": "/assets/nadi-bumi.webp",
+      "githubUrl": "https://github.com/IvandryPage/nadi-bumi"
+    },
+    {
+      "id": "raivfy",
+      "title": "RAiVFY",
+      "subtitle": "Pengelola playlist musik terminal dengan linked list",
+      "concept": "RAiVFY adalah aplikasi terminal untuk mengelola playlist musik yang dibuat sebagai tugas akhir praktikum Algoritma dan Struktur Data bersama Muhammad Rafid Habibi. Terinspirasi dari alur dasar Spotify, program C++ ini menggunakan linked list untuk menyimpan dan mengubah daftar lagu, lalu menyediakan pencarian serta pengurutan. Pengguna berinteraksi sepenuhnya lewat terminal.",
+      "stack": ["C++", "Linked List", "Stack & Queue", "Sorting/Searching"],
+      "categories": ["Software Development"],
+      "status": "Proyek Akademik",
+      "details": {
+        "context": "Proyek akhir praktikum Algoritma dan Struktur Data.",
+        "contribution": "Saya mengerjakan program ini bersama Muhammad Rafid Habibi sebagai latihan penerapan struktur data.",
+        "implementation": [
+          "C++",
+          "Linked list untuk menyimpan dan mengelola lagu",
+          "Stack dan queue",
+          "Operasi pencarian dan pengurutan",
+          "Input dan output terminal"
+        ],
+        "challenges": []
+      },
+      "imageUrl": "/assets/raivfy.webp",
+      "githubUrl": "https://github.com/IvandryPage/praktikum-algo-project"
     }
   ]
 }

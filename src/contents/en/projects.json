@@ -12,37 +12,6 @@
     }
   },
   "projects": [
-   {
-      "id": "lab-jif",
-      "title": "Lab JIF",
-      "subtitle": "A VS Code extension for managing and documenting laboratory practicum sessions",
-      "concept": "Lab JIF is a VS Code extension designed for Informatics students at UPN Veteran Yogyakarta. It brings practicum activities into the development environment, allowing students to track their sessions, record their work, and submit end-of-session reflections. It also includes an @LabJIF assistant in Copilot Chat for guided support, along with one-click workspace archiving. Built with TypeScript and published on the VS Code Marketplace, the extension has reached over 500 installs.",
-      "stack": [
-        "Visual Studio Code",
-        "TypeScript",
-        "GitHub Copilot Chat",
-        "Extension Development"
-      ],
-      "categories": ["Software Development"],
-      "status": "Completed",
-      "details": {
-        "context": "Developed to support laboratory practicum activities for Informatics students at UPN Veteran Yogyakarta.",
-        "contribution": "I developed a VS Code extension that brings practicum tracking, guided assistance, reflection reporting, and workspace archiving into one environment.",
-        "implementation": [
-          "TypeScript",
-          "VS Code Extension API",
-          "Copilot Chat integration",
-          "Workspace management and ZIP archiving",
-          "Custom .ljf reflection reports"
-        ],
-        "challenges": [
-          "Designing a workflow that fits existing laboratory practicum activities.",
-          "Integrating guided assistance into the VS Code development environment.",
-          "Managing student workspaces and reflection reports while respecting university privacy requirements."
-        ]
-      },
-      "liveUrl": "https://marketplace.visualstudio.com/items?itemName=lab-jif.lab-jif"
-    },
     {
       "id": "verdict",
       "title": "Verdict",
@@ -71,63 +40,6 @@
       },
       "imageUrl": "/assets/verdict.png",
       "githubUrl": "https://github.com/IvandryPage/verdict"
-    },
-    {
-      "id": "chronicle-log",
-      "title": "Chronicle Log",
-      "subtitle": "A personal diary app with category-based journal entries",
-      "concept": "Chronicle Log is a personal diary app for storing notes and retrieving information directly from the device. Entries are grouped into categories, and users enter a category into a search-like screen to open the matching journal entries. Built with .NET MAUI, C#, and SQLite, it is intended for people who prefer keeping personal records locally. The current version does not encrypt stored data.",
-      "stack": [".NET MAUI", "C#", "SQLite", "Windows"],
-      "categories": ["Mobile Development", "Software Development"],
-      "status": "Completed",
-      "details": {
-        "context": "The app was created to keep personal journals and information on the user's device, for people who want more control over where their private records are stored.",
-        "contribution": "I built the application end to end, from local storage and journal searching to category-based access.",
-        "implementation": [
-          ".NET MAUI and C#",
-          "SQLite for local storage",
-          "Category-based note organization and retrieval",
-          "Keyword or key-based access flow",
-          "Windows platform"
-        ],
-        "challenges": [
-          "Building the application from scratch meant learning app architecture, .NET MAUI features, and the development workflow as part of the process.",
-          "The interface and user flow are unfinished in the current version.",
-          "Stored data is not protected with encryption."
-        ]
-      },
-      "imageUrl": "/assets/chronicle-log.webp",
-      "liveUrl": "https://github.com/IvandryPage/chronicle-log/releases/tag/v1.2.0",
-      "githubUrl": "https://github.com/IvandryPage/chronicle-log"
-    },
-    {
-      "id": "pixelated-journal",
-      "title": "Pixelated",
-      "subtitle": "C++, SFML, and game systems learning experiments",
-      "concept": "Pixelated is a learning archive containing C++ experiments and small games built to understand the fundamentals of game development. It includes SFML work, game loops, ECS architecture, system experiments, and technical notes gathered along the way. Unreal Engine is still a learning plan rather than an implemented part of the archive.",
-      "stack": ["C++", "SFML", "ECS Architecture"],
-      "categories": ["Game Development", "Software Development"],
-      "status": "Experimental",
-      "details": {
-        "context": "The repository was created as an experimental space for learning C++, SFML, and the fundamentals of game architecture and systems.",
-        "contribution": "I built game loops, used SFML for game development and rendering, and experimented with ECS structure and different code systems.",
-        "implementation": [
-          "C++",
-          "SFML",
-          "Game loops",
-          "Entity Component System architecture",
-          "Code and system experiments",
-          "Technical notes"
-        ],
-        "challenges": [
-          "Understanding C++ and unfamiliar game development concepts at the same time.",
-          "Structuring a game loop and organizing different systems clearly.",
-          "Learning ECS patterns and applying them across separate experiments.",
-          "Unreal Engine remains a learning roadmap rather than an implemented part of the repository."
-        ]
-      },
-      "imageUrl": "/assets/pixelated.webp",
-      "githubUrl": "https://github.com/IvandryPage/pixelated"
     },
     {
       "id": "recrafted",
@@ -160,73 +72,64 @@
       "githubUrl": "https://github.com/IvandryPage/recrafted"
     },
     {
-      "id": "raivfy",
-      "title": "RAiVFY",
-      "subtitle": "A terminal music playlist manager using linked lists",
-      "concept": "RAiVFY is a terminal-based music playlist manager built as an Algorithm and Data Structures practicum project with Muhammad Rafid Habibi. Inspired by core Spotify-style playlist behavior, the C++ program uses linked lists to store and modify songs, with search and sorting operations. Users manage the playlist entirely through a terminal interface.",
-      "stack": ["C++", "DSA", "Memory Management"],
-      "categories": ["Software Development"],
-      "status": "Academic Project",
+      "id": "pixelated-journal",
+      "title": "Pixelated",
+      "subtitle": "C++, SFML, and game systems learning experiments",
+      "concept": "Pixelated is a learning archive containing C++ experiments and small games built to understand the fundamentals of game development. It includes SFML work, game loops, ECS architecture, system experiments, and technical notes gathered along the way. Unreal Engine is still a learning plan rather than an implemented part of the archive.",
+      "stack": ["C++", "SFML", "ECS Architecture"],
+      "categories": ["Game Development", "Software Development"],
+      "status": "Experimental",
       "details": {
-        "context": "RAiVFY was submitted for the Algorithm and Data Structures practicum.",
-        "contribution": "I developed the program with Muhammad Rafid Habibi as a practical application of data structures.",
+        "context": "The repository was created as an experimental space for learning C++, SFML, and the fundamentals of game architecture and systems.",
+        "contribution": "I built game loops, used SFML for game development and rendering, and experimented with ECS structure and different code systems.",
         "implementation": [
           "C++",
-          "Linked lists for storing and managing songs",
-          "Stack and queue operations",
-          "Search and sorting algorithms",
-          "Terminal input and output"
+          "SFML",
+          "Game loops",
+          "Entity Component System architecture",
+          "Code and system experiments",
+          "Technical notes"
         ],
-        "challenges": []
+        "challenges": [
+          "Understanding C++ and unfamiliar game development concepts at the same time.",
+          "Structuring a game loop and organizing different systems clearly.",
+          "Learning ECS patterns and applying them across separate experiments.",
+          "Unreal Engine remains a learning roadmap rather than an implemented part of the repository."
+        ]
       },
-      "imageUrl": "/assets/raivfy.webp",
-      "githubUrl": "https://github.com/IvandryPage/praktikum-algo-project"
+      "imageUrl": "/assets/pixelated.webp",
+      "githubUrl": "https://github.com/IvandryPage/pixelated"
     },
     {
-      "id": "terahub",
-      "title": "TeraHub",
-      "subtitle": "PHP and MySQL marketplace for game items",
-      "concept": "TeraHub is a website for buying and selling game items, developed with Muhammad Rafid Habibi for a Web Programming final project. Built with PHP and MySQL, it provides item data management, user sessions, and server-side input checking.",
-      "stack": ["PHP", "MySQL", "Relational DB"],
-      "categories": ["Web Development", "Software Development"],
-      "status": "Academic Project",
-      "details": {
-        "context": "TeraHub was developed as a Web Programming course final project.",
-        "contribution": "I collaborated with Muhammad Rafid Habibi on the PHP and MySQL implementation.",
-        "implementation": [
-          "PHP server-side logic",
-          "MySQL item data storage",
-          "Create, read, update, and delete operations",
-          "User session handling",
-          "Server-side input validation"
-        ],
-        "challenges": []
-      },
-      "imageUrl": "/assets/terahub.webp",
-      "githubUrl": "https://github.com/IvandryPage/praktikum-web-project"
-    },
-    {
-      "id": "nadi-bumi",
-      "title": "Nadi Bumi",
-      "subtitle": "PHP earthquake monitoring and education website",
-      "concept": "Nadi Bumi is a PHP website for presenting earthquake monitoring information and disaster education. It uses MySQL or MariaDB and runs locally through XAMPP.",
-      "stack": ["PHP", "MySQL / MariaDB", "HTML", "CRUD"],
-      "categories": ["Web Development", "Software Development"],
+      "id": "lab-jif",
+      "title": "Lab JIF",
+      "subtitle": "A VS Code extension for managing and documenting laboratory practicum sessions",
+      "concept": "Lab JIF is a VS Code extension designed for Informatics students at UPN Veteran Yogyakarta. It brings practicum activities into the development environment, allowing students to track their sessions, record their work, and submit end-of-session reflections. It also includes an @LabJIF assistant in Copilot Chat for guided support, along with one-click workspace archiving. Built with TypeScript and published on the VS Code Marketplace, the extension has reached over 500 installs.",
+      "stack": [
+        "Visual Studio Code",
+        "TypeScript",
+        "GitHub Copilot Chat",
+        "Extension Development"
+      ],
+      "categories": ["Software Development"],
       "status": "Completed",
       "details": {
-        "context": "Nadi Bumi was created as a website for earthquake information and public disaster education.",
-        "contribution": "I developed the website and its data management areas.",
+        "context": "Developed to support laboratory practicum activities for Informatics students at UPN Veteran Yogyakarta.",
+        "contribution": "I developed a VS Code extension that brings practicum tracking, guided assistance, reflection reporting, and workspace archiving into one environment.",
         "implementation": [
-          "PHP",
-          "MySQL or MariaDB",
-          "Server-side input validation",
-          "Server-rendered pages",
-          "Local XAMPP environment"
+          "TypeScript",
+          "VS Code Extension API",
+          "Copilot Chat integration",
+          "Workspace management and ZIP archiving",
+          "Custom .ljf reflection reports"
         ],
-        "challenges": []
+        "challenges": [
+          "Designing a workflow that fits existing laboratory practicum activities.",
+          "Integrating guided assistance into the VS Code development environment.",
+          "Managing student workspaces and reflection reports while respecting university privacy requirements."
+        ]
       },
-      "imageUrl": "/assets/nadi-bumi.webp",
-      "githubUrl": "https://github.com/IvandryPage/nadi-bumi"
+      "liveUrl": "https://marketplace.visualstudio.com/items?itemName=lab-jif.lab-jif"
     },
     {
       "id": "senapath",
@@ -286,6 +189,142 @@
       },
       "imageUrl": "/assets/mizanaa.png",
       "githubUrl": "https://github.com/IvandryPage/mizanaa"
+    },
+    {
+      "id": "chronicle-log",
+      "title": "Chronicle Log",
+      "subtitle": "A personal diary app with category-based journal entries",
+      "concept": "Chronicle Log is a personal diary app for storing notes and retrieving information directly from the device. Entries are grouped into categories, and users enter a category into a search-like screen to open the matching journal entries. Built with .NET MAUI, C#, and SQLite, it is intended for people who prefer keeping personal records locally. The current version does not encrypt stored data.",
+      "stack": [".NET MAUI", "C#", "SQLite", "Windows"],
+      "categories": ["Mobile Development", "Software Development"],
+      "status": "Completed",
+      "details": {
+        "context": "The app was created to keep personal journals and information on the user's device, for people who want more control over where their private records are stored.",
+        "contribution": "I built the application end to end, from local storage and journal searching to category-based access.",
+        "implementation": [
+          ".NET MAUI and C#",
+          "SQLite for local storage",
+          "Category-based note organization and retrieval",
+          "Keyword or key-based access flow",
+          "Windows platform"
+        ],
+        "challenges": [
+          "Building the application from scratch meant learning app architecture, .NET MAUI features, and the development workflow as part of the process.",
+          "The interface and user flow are unfinished in the current version.",
+          "Stored data is not protected with encryption."
+        ]
+      },
+      "imageUrl": "/assets/chronicle-log.webp",
+      "liveUrl": "https://github.com/IvandryPage/chronicle-log/releases/tag/v1.2.0",
+      "githubUrl": "https://github.com/IvandryPage/chronicle-log"
+    },
+    {
+      "id": "roboticschool",
+      "title": "Roboticschool",
+      "subtitle": "Web platform for managing a robotics school",
+      "concept": "Roboticschool is a web platform for managing robotics school operations in one system. It covers student registration, role-based accounts, programs and classes, live-session schedules, learning modules, assignments, progress tracking, certificates, robotics assets, payments, and management reports.",
+      "stack": [
+        "Laravel",
+        "PHP",
+        "Blade",
+        "Tailwind CSS",
+        "Livewire",
+        "MySQL",
+        "Playwright",
+        "Scrum"
+      ],
+      "categories": [
+        "Web Development",
+        "Software Development"
+      ],
+      "status": "Academic Project",
+      "details": {
+        "context": "Built as the final project for a Software Engineering course using the Scrum framework.",
+        "contribution": "I served as project manager and co-system analyst for a team of around 40 students. I coordinated backend and frontend work, aligned system requirements, and helped organize and track development tasks.",
+        "implementation": [
+          "Laravel and PHP for the backend",
+          "Blade and Tailwind CSS for the interface",
+          "MySQL for application data",
+          "Livewire for interactive components",
+          "Playwright for end-to-end testing",
+          "Scrum-based requirements documentation and task planning"
+        ],
+        "challenges": [
+          "Coordinating around 40 team members across backend and frontend work.",
+          "Breaking a broad system scope into implementable modules and sprints.",
+          "Keeping registration, learning, assessment, certificates, and administration integrated."
+        ]
+      },
+      "githubUrl": "https://github.com/IvandryPage/roboticschool"
+    },
+    {
+      "id": "terahub",
+      "title": "TeraHub",
+      "subtitle": "PHP and MySQL marketplace for game items",
+      "concept": "TeraHub is a website for buying and selling game items, developed with Muhammad Rafid Habibi for a Web Programming final project. Built with PHP and MySQL, it provides item data management, user sessions, and server-side input checking.",
+      "stack": ["PHP", "MySQL", "Relational DB"],
+      "categories": ["Web Development", "Software Development"],
+      "status": "Academic Project",
+      "details": {
+        "context": "TeraHub was developed as a Web Programming course final project.",
+        "contribution": "I collaborated with Muhammad Rafid Habibi on the PHP and MySQL implementation.",
+        "implementation": [
+          "PHP server-side logic",
+          "MySQL item data storage",
+          "Create, read, update, and delete operations",
+          "User session handling",
+          "Server-side input validation"
+        ],
+        "challenges": []
+      },
+      "imageUrl": "/assets/terahub.webp",
+      "githubUrl": "https://github.com/IvandryPage/praktikum-web-project"
+    },
+    {
+      "id": "nadi-bumi",
+      "title": "Nadi Bumi",
+      "subtitle": "PHP earthquake monitoring and education website",
+      "concept": "Nadi Bumi is a PHP website for presenting earthquake monitoring information and disaster education. It uses MySQL or MariaDB and runs locally through XAMPP.",
+      "stack": ["PHP", "MySQL / MariaDB", "HTML", "CRUD"],
+      "categories": ["Web Development", "Software Development"],
+      "status": "Completed",
+      "details": {
+        "context": "Nadi Bumi was created as a website for earthquake information and public disaster education.",
+        "contribution": "I developed the website and its data management areas.",
+        "implementation": [
+          "PHP",
+          "MySQL or MariaDB",
+          "Server-side input validation",
+          "Server-rendered pages",
+          "Local XAMPP environment"
+        ],
+        "challenges": []
+      },
+      "imageUrl": "/assets/nadi-bumi.webp",
+      "githubUrl": "https://github.com/IvandryPage/nadi-bumi"
+    },
+    {
+      "id": "raivfy",
+      "title": "RAiVFY",
+      "subtitle": "A terminal music playlist manager using linked lists",
+      "concept": "RAiVFY is a terminal-based music playlist manager built as an Algorithm and Data Structures practicum project with Muhammad Rafid Habibi. Inspired by core Spotify-style playlist behavior, the C++ program uses linked lists to store and modify songs, with search and sorting operations. Users manage the playlist entirely through a terminal interface.",
+      "stack": ["C++", "DSA", "Memory Management"],
+      "categories": ["Software Development"],
+      "status": "Academic Project",
+      "details": {
+        "context": "RAiVFY was submitted for the Algorithm and Data Structures practicum.",
+        "contribution": "I developed the program with Muhammad Rafid Habibi as a practical application of data structures.",
+        "implementation": [
+          "C++",
+          "Linked lists for storing and managing songs",
+          "Stack and queue operations",
+          "Search and sorting algorithms",
+          "Terminal input and output"
+        ],
+        "challenges": []
+      },
+      "imageUrl": "/assets/raivfy.webp",
+      "githubUrl": "https://github.com/IvandryPage/praktikum-algo-project"
     }
   ]
 }
